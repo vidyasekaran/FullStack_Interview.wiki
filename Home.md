@@ -293,3 +293,69 @@ Pipelines as code means, The configuration of build, test, release and infrastru
 
 https://www.interviewbit.com/shell-scripting-interview-questions/
 
+# Angular2 
+
+https://www.simplilearn.com/angular2-interview-questions-and-answers-article
+
+
+1. What’s the difference between Angular JS and Angular 2?
+
+This is one of the most frequently asked Angular 2 interview questions. Angular 2 is a complete rewrite of Angular JS. Angular 2 is geared more towards developing mobile applications.
+
+2.  What are the main advantages of Angular 2?
+
+Mobile-Friendly: Angular 2 was created with the mobile app industry in mind.
+
+Browser Compatibility: Angular 2 supports Internet Explorer 9, 10, 11, Firefox, Chrome, Safari, Android 4.1, as well as Microsoft Edge.
+
+Cross-Platform Flexibility: When using Angular 2, developers can design applications that can run on desktop systems, Android-based devices, iOS-based devices, etc.
+
+High Performance: Angular2 uses a highly optimized superset of JavaScript that makes both the app and website load faster. Additionally, Angular2’s new component router results in faster loads.
+
+Code Generation: Templates are turned into code that's highly optimized for today's JavaScript virtual machines. This gives the developer all of the benefits of hand-written code, but with a framework’s productivity.
+
+Cost-Effective: And of course, Angular is open source, so the price is right!
+
+3.  The main components are:
+
+Component- Brings the modules together
+Metadata- Adds more data to the Angular JS class
+Modules- Breaks up the application into logical pieces of code, each module performing a single task
+Service- Creates a component that can be shared across the whole application
+Templates- Defines an Angular JS application’s views
+
+4. What’s an EventEmitter?
+
+It’s a class in the Angular framework that emits custom events.
+
+5. What’s a Directive?
+
+Directives add behavior to existing DOM elements. They design reusable components.
+
+6. Explain Routing.
+
+Routing aids in directing users to different pages depending on what option they chose on the main page. Therefore, the required Angular Component that gets rendered to the user is determined by whatever option they chose.
+
+7. Describe Lazy Loading.
+
+This is a technique where, instead of an entire web page being loaded and given to the user in one shot, only the wanted section gets loaded in, with the rest of content delayed until needed, if at all
+
+8. What’s a Pipe?
+
+Pipes edit, transform and format the data within the template. Bottom line, pipes takes input data and transforms it into output into something that we want.
+
+9. How do you handle Angular application errors?
+
+All Angular applications have an error handling option. Just include the ReactJS catch library, then use the catch function. The catch function, in turn, contains a link that sends you to the Error Handler function. When in the Error Handler Function, you send the error in question to the console, while also sending the error back to the main program in order to assure continued operation of the main program.
+
+Once this is all in place, whenever an error arises in the future, it’ll be redirected to the browser’s error console.
+
+10. Can you convert a string into a date?
+
+This is what the syntax looks like:
+
+<div>
+
+ The date of this Tutorial is {{newdate | date:"MM/dd/yy"}}
+
+</div>
