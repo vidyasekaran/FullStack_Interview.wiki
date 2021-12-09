@@ -107,7 +107,88 @@ no-argument static factory method to instantiate another bean.
 Spring boot actuator is one of the important feature in spring boot framework. Spring boot actuator helps you to access the current state of the running application in production environment.
 
 
+# MongoDB
 
+https://www.interviewbit.com/mongodb-interview-questions/
+
+1. What are some of the advantages of MongoDB?
+
+MongoDB supports field, range-based, string pattern matching type queries. for searching the data in the database 
+MongoDB support primary and secondary index on any fields
+MongoDB basically uses JavaScript objects in place of procedures
+MongoDB uses a dynamic database schema
+MongoDB is very easy to scale up or down
+MongoDB has inbuilt support for data partitioning (Sharding)
+
+2. What is a Document in MongoDB?
+
+A Document in MongoDB is an ordered set of keys with associated values. It is represented by a map, hash, or dictionary. 
+
+In JavaScript, documents are represented as objects:
+
+{"greeting" : "Hello world!"}
+
+Complex documents will contain multiple key/value pairs:
+{"greeting" : "Hello world!", "views" : 3}
+
+3. What is a Collection in MongoDB?
+
+A collection in MongoDB is a group of documents. If a document is the MongoDB analog of a row in a relational database, then a collection can be thought of as the analog to a table.
+
+4. What are some features of MongoDB?
+
+**Indexing**: It supports generic secondary indexes and provides unique, compound, geospatial, and full-text indexing capabilities as well.
+
+**Aggregation**: It provides an aggregation framework based on the concept of data processing pipelines.
+
+**Special collection and index types**: It supports time-to-live (TTL) collections for data that should expire at a certain time
+
+**File storage**: It supports an easy-to-use protocol for storing large files and file metadata.
+
+**Sharding**: Sharding is the process of splitting data up across machines
+
+5. How to add data in MongoDB?
+
+> db.books.insertOne({"title" : "Start With Why"})
+
+6. How do you Update a Document
+Once a document is stored in the database, it can be changed using one of several update methods: updateOne, updateMany, and replaceOne. updateOne and updateMany each takes a filter document as their first parameter and a modifier document, which describes changes to make, as the second parameter.
+
+7. How to perform queries in MongoDB?
+db.users.find({"age" : 24})
+
+8. When to use MongoDB?
+
+You should use MongoDB when you are building internet and business applications that need to evolve quickly and scale elegantly. MongoDB is popular with developers of all kinds who are building scalable applications using agile methodologies.
+
+MongoDB is a great choice if one needs to:
+
+Support a rapid iterative development.
+Scale to high levels of read and write traffic - MongoDB supports horizontal scaling through Sharding, distributing data across several machines, and facilitating high throughput operations with large sets of data.
+
+Scale your data repository to a massive size.
+
+Evolve the type of deployment as the business changes.
+
+Store, manage and search data with text, geospatial, or time-series dimensions. 
+
+9. Explain the term “Indexing” in MongoDB.
+
+In MongoDB, indexes help in efficiently resolving queries. What an Index does is that it stores a small part of the data set in a form that is easy to traverse. The index stores the value of the specific field or set of fields, ordered by the value of the field as specified in the index. 
+MongoDB’s indexes work almost identically to typical relational database indexes.
+
+Indexes look at an ordered list with references to the content. These in turn allow MongoDB to query orders of magnitude faster. To create an index, use the createIndex collection method.
+
+For example:
+
+> db.users.find({"username": "user101"}).explain("executionStats")
+
+Here, executionStats mode helps us understand the effect of using an index to satisfy queries
+
+10. Explain the process of Sharding.
+
+Sharding is the process of splitting data up across machines. We also use the term “partitioning” sometimes to describe this concept. We can store more data and handle more load without requiring larger or more powerful machines, by putting a subset of data on each machine.
+In the figure below, RS0 and RS1 are shards. MongoDB’s sharding allows you to create a cluster of many machines (shards) and break up a collection across them, putting a subset of data on each shard. This allows your application to grow beyond the resource limits of a standalone server or replica set.
 # AWS
 
 1. List different types of Cloud Services.
