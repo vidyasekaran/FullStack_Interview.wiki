@@ -1,3 +1,16 @@
+# Application Architecture
+
+https://www.redhat.com/en/topics/cloud-native-apps/what-is-an-application-architecture
+
+An application architecture describes the patterns and techniques used to design and build an application. 
+
+# Information Architecture
+
+https://www.uxbooth.com/articles/complete-beginners-guide-to-information-architecture/
+
+
+
+
 # JAVA Questions
 
 Java 8 features
@@ -242,5 +255,37 @@ Application Load Balancer Network Load Balancer Classic Load Balancer
 EBS volume is network attached drive which results in slow performance but data is persistent meaning even if you reboot the instance data will be there.
 
 Instance store instance store provides temporary block-level storage for your instance. This storage is located on disks that are physically attached to the host computer.
+
+
+# CI/CD
+
+https://www.qfles.com/interview-question/ci-cd-pipeline-interview-questions
+
+1. What is CI/CD Pipeline? Why to use it? When to use it?
+
+2. What is difference between Continuous Deployment and Continuous Delivery?
+
+Continuous Deployment and Continuous Delivery are two different processes.
+
+Continuous Deployment - refers a system that allows deployment of every new changes that comes in source code from a developer.
+Continuous Delivery - refers the automation of entire software release process.
+
+3. What do you understand by fully automated CI/CD (Continuous Deployment) Pipeline?
+
+A fully automated pipeline is one, that provides the capability to deploy new developer changes to production or any non-production environment with seamless experience and without human intervention. A fully automated pipeline may consist of many stages as below. Once developer commits the code changes then no human intervention is required.
+
+Commit new changes - Developer commits new code changes to source code manager.
+Build - Latest changes are build and artifacts are created on server.
+Tests - Unit Tests or Integration testing is performed on server.
+Deploy - The Latest build version is deployed.
+
+3. What different CI/CD tools do you know?
+
+Jenkins (open source tool), MS Azure DevOps, Microsoft VSTS, Bamboo, GitLab, Codeship, Codefresh, TeamCity
+
+
+4. What do you understand from Pipeline as Code?
+
+Pipelines as code means, The configuration of build, test, release and infrastructure pipelines is managed via code that should be placed under some source control. Pipeline as code can be reused with other components. This code perform all activities of pipeline jobs like build, test and deploy in an automated manner. Azure Resource Manager templates (ARM templates) in Azure is the common example of Pipeline as Code.
 
 
