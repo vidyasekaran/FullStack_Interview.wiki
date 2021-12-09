@@ -289,3 +289,7 @@ Jenkins (open source tool), MS Azure DevOps, Microsoft VSTS, Bamboo, GitLab, Cod
 Pipelines as code means, The configuration of build, test, release and infrastructure pipelines is managed via code that should be placed under some source control. Pipeline as code can be reused with other components. This code perform all activities of pipeline jobs like build, test and deploy in an automated manner. Azure Resource Manager templates (ARM templates) in Azure is the common example of Pipeline as Code.
 
 
+# Shell Programming
+
+https://www.interviewbit.com/shell-scripting-interview-questions/
+
