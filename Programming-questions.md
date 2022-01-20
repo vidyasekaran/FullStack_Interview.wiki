@@ -12,8 +12,10 @@ Return multiple values in Java
 
 https://www.geeksforgeeks.org/returning-multiple-values-in-java/?ref=lbp
 
-Convert 
+Converting Double data to String data
 
-// Converting Double data to String data
- String output = Double.toString(number);
+String output = Double.toString(number);
 
+String s1 = String.valueOf(a);
+
+https://www.geeksforgeeks.org/java-program-to-convert-double-to-string/
