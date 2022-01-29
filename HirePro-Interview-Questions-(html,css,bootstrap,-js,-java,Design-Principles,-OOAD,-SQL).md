@@ -117,3 +117,11 @@ Syntax select , insert  update
 How /why do u use joins in tables.
 
 Use of index
+
+**Seniors**
+
+Tell me some of the design patterns used?
+
+how do you perform code review?
+
+mentor and guide team? any experience?
