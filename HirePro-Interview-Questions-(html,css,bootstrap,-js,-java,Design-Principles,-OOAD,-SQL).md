@@ -9,7 +9,7 @@ aggregation( has-a, bank,employee, both entities survive individually )
 
 composition (part-of, body-heart, restricted form of aggregation, represents part of relationship  both objects depend on each other like car,engine, one cannot exist without other. Library, books.
 
-**2. Dp working knowledge ? **
+**2. Dp working knowledge ?**
 Solid - srp, 
 
 open close (open for extension closed for modification; override and modify behaviour or pass initial parameter during startup and extend its functionaliy), 
@@ -20,7 +20,7 @@ interface seg (dont force unnecessary method implementation- create pdf report a
 
 dep inversion ( depend abstraction- depend on abstract not concrete, design such a way all modules can be separated from each other using abstract layer to bind them together ex: bean configuration in spring, dependences are externally managed thru XML) 
 
-**3. Java basic and advanced **
+**3. Java basic and advanced**
 
 instance and local variables.
 
@@ -110,7 +110,7 @@ What is fuction hoisting
 What is implicit coercion?
 
 
-**10. SQL cmd queries **
+**10. SQL cmd queries**
 
 Syntax select , insert  update
 
