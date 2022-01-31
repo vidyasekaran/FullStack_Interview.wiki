@@ -1,5 +1,7 @@
 Interview questions ...
 
+https://hackr.io/blog/java-interview-questions
+
 **1. Oops, ooad knowledge.**
 
 Explain oops concepts.
@@ -66,16 +68,56 @@ String immutability explain
 
 What is String Pool in Java?
 
+Tell me some of the classes in collections framework
+
+Following are the various constituents of the collections framework:
+
+Classes – Array List, Linked List, Lists, and Vector
+
+Interfaces – Collection, List, Map, Queue, Set, Sorted Map, and Sorted Set
+
+Maps – HashMap, HashTable, LinkedHashMap, and TreeMap
+
+Queues – Priority Queue
+
+Sets – Hash Set, Linked Hash Set, and Tree Set
+
+Please explain the various types of garbage collectors in Java?
+
+Serial Garbage Collector–
+
+Parallel Garbage Collector – 
+
+CMS Garbage Collector–
+
+G1 Garbage Collector –
+
+What do you understand by Synchronization in Java? What is its most significant disadvantage?
+
+Answer: If several threads try to access a single block of code, then there is an increased chance of producing inaccurate results. Synchronization is used to prevent this.
+
+Note: It is recommended to avoid implementing synchronization for all methods. This is because when only one thread can access the synchronized code, the next thread needs to wait. Consequently, it results in slower performance of the program.
 
 
-List, set , map 
 
-Java8 
+Java8
 
-Default method interface,optional,
-Fp, lambda expressions, streams.
+Default method interface,optional, Fp, lambda expressions, streams.
+
+
 
 **4. Real time working java**
+
+Program for string reversal without using inbuilt function
+
+char charArray[] = input.toCharArray();
+System.out.println("Reversed String -> ");
+
+for(int i = charArray.length-1;i>=0; i--)
+{
+System.out.print(charArray[i]);
+}
+
 
 palindrome,
 
