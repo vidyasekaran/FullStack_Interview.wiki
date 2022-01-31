@@ -2,6 +2,8 @@ Interview questions ...
 
 **1. Oops, ooad knowledge.**
 
+Explain oops concepts.
+
 Oops-Abstraction,encapsulation, inheritance, polymorphism. 
 Ooad-association ( relationship between 2 class, association can be 1 -1, 1 to many, many to one, many to many, 
 
