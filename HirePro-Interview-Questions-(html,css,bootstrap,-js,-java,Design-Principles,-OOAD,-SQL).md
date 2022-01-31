@@ -24,16 +24,32 @@ dep inversion ( depend abstraction- depend on abstract not concrete, design such
 
 **3. Java basic and advanced**
 
-instance and local variables.
-
-equals and == operator 
-constructor overloading
+instance and local variables
 
 Method overloading and overriding with example 
 
 final keyword in variable,method and class. 
 
 Final, finally and finalize same? 
+
+Diff b/w hascode and equals method
+
+
+How does the throw keyword differ from the throws keyword?
+
+Could you explain various types of Exceptions in Java? Also, tell us about the different ways of handling them.
+
+Checked Exceptions  And unChecked Exceptions
+
+Exceptions in Java are handled in two ways:
+
+Declaring the throws keyword - public void add() throws Exception
+
+Using try catch
+
+How do you make a thread in Java? Give examples. 
+Extends thread and implements runnable
+
 
 String immutability and str pool
 
