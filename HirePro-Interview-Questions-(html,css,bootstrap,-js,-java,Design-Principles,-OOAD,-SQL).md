@@ -102,7 +102,24 @@ Note: It is recommended to avoid implementing synchronization for all methods. T
 
 Java8
 
-Default method interface,optional, Fp, lambda expressions, streams.
+1.Functional programming
+
+2.Lambda expressions.
+
+3.Stream api.
+
+4.Optional class to avoid nullpointers.
+
+5.Default methods in interfaces.
+
+6.Static methods in interfaces.
+
+6.Type inference used in lambda and method reference.
+
+7.Async operation - CompletableFuture future.
+
+8. Garbage collector in Java 8
+
 
 
 
