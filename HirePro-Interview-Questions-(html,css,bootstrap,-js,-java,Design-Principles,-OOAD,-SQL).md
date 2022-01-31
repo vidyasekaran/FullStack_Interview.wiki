@@ -24,7 +24,16 @@ dep inversion ( depend abstraction- depend on abstract not concrete, design such
 
 **3. Java basic and advanced**
 
-instance and local variables
+Please explain what do you mean by an Abstract class and an Abstract method?
+
+abstract class in Java is a class that can't be instantiated
+
+Also, an abstract method name is followed by the abstract keyword. 
+
+Any concrete subclass that extends the abstract class must provide an 
+implementation for abstract methods.
+
+How is an Abstract class different from an Interface?
 
 Method overloading and overriding with example 
 
@@ -47,11 +56,17 @@ Declaring the throws keyword - public void add() throws Exception
 
 Using try catch
 
+Explain exception propagation?
+
 How do you make a thread in Java? Give examples. 
 Extends thread and implements runnable
 
 
-String immutability and str pool
+String immutability explain
+
+What is String Pool in Java?
+
+
 
 List, set , map 
 
