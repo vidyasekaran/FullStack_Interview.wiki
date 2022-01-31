@@ -119,6 +119,18 @@ System.out.print(charArray[i]);
 }
 
 
+Program to delete duplicate from an array
+Add to set 
+
+ArrayList duplicate = new ArrayList();
+duplicate.add(5);
+duplicate.add(7);
+duplicate.add(1);
+duplicate.add(4);
+duplicate.add(1);
+duplicate.add(7);
+Set <Integer> withoutDuplicates = new LinkedHashSet<Integer>(duplicate)
+
 palindrome,
 
 number of words in a line.
