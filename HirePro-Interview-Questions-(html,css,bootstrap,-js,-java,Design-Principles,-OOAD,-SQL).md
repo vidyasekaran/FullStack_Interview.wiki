@@ -108,6 +108,8 @@ Default method interface,optional, Fp, lambda expressions, streams.
 
 **4. Real time working java**
 
+Program to swap two numbers
+
 Program for string reversal without using inbuilt function
 
 char charArray[] = input.toCharArray();
@@ -131,7 +133,7 @@ duplicate.add(1);
 duplicate.add(7);
 Set <Integer> withoutDuplicates = new LinkedHashSet<Integer>(duplicate)
 
-palindrome,
+Program to check if the given string is a palindrome.
 
 number of words in a line.
 
