@@ -2,7 +2,7 @@ Interview questions ...
 
 https://hackr.io/blog/java-interview-questions
 
-**1. Oops, ooad knowledge.**
+# **1. Oops, ooad knowledge.**
 
 Explain oops concepts.
 
