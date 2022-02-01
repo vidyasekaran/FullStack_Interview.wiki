@@ -290,6 +290,7 @@ What is implicit coercion?
 
 https://www.interviewbit.com/angular-interview-questions/
 
+
 1. Why were client-side frameworks like Angular introduced?
 
 For applications that use complex logic, developers had to put in extra effort to maintain separation of concerns for the app. Also, jQuery did not provide facilities for data handling across views.
@@ -297,11 +298,13 @@ For applications that use complex logic, developers had to put in extra effort t
 2. How does an Angular application work?
 https://www.interviewbit.com/angular-interview-questions/
 
-3. Explain me about pipes?
+3. Explain Components, Modules and Services in Angular
 
-4. Steps for creating a service in angular?
+4. Explain me about pipes?
 
-5. angular 2 hooks?
+5. Steps for creating a service in angular?
+
+6. angular 2 hooks?
 
 
 # **11. Working knowledge of Mysql, Postrgres and MongoDB?**
