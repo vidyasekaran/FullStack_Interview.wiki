@@ -160,9 +160,45 @@ eureka:
 
 how do you pro grammatically list all the micro services?
 
+   @Autowired
+   DiscoveryClient discoveryClient;
+   @RequestMapping("name")
+   public String getMicroserviceName()
+   {
+      List<ServiceInstance> list =
+                             discoveryClient.getInstances("Micro2");
+
+      //Iterate the list to get all microservice detail
+
+      ServiceInstance service2 = list.get(0);
+      URI micro2URI = service2.getUri();
+      String micro2Response = new
+                       RestTemplate().postForObject(micro2URI +
+                       "/micro2/name", null, String.class);
+      return "micro1 : " + micro2Response;
+   }
+
+
 You have a service name with that how to you access another microservice? 
 
 Service Discovery: Eureka Clients - https://cloud.spring.io/spring-cloud-netflix/multi/multi__service_discovery_eureka_clients.html
+
+@Autowired
+   DiscoveryClient discoveryClient;
+   @RequestMapping("name")
+   public String getMicroserviceName()
+   {
+      List<ServiceInstance> list =
+                             discoveryClient.getInstances("Micro2");
+      ServiceInstance service2 = list.get(0);
+      URI micro2URI = service2.getUri();
+      String micro2Response = new
+                       RestTemplate().postForObject(micro2URI +
+                       "/micro2/name", null, String.class);
+      return "micro1 : " + micro2Response;
+   }
+
+
 
 You are invoking a chain of microservices and one of the microservices is down? how to tackle this?
 
