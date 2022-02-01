@@ -288,7 +288,16 @@ What is implicit coercion?
 
 **11. Working knowledge of Mysql, Postrgres and MongoDB?**
 
+https://www.interviewbit.com/mongodb-interview-questions/
 
+What is mongodb? 
+
+ What is a Document in MongoDB? A Document in MongoDB is an ordered set of keys with associated values. 
+Document is analogus to row in a DB
+
+What is a Collection in MongoDB? 
+
+A collection in MongoDB is a group of documents. If a document is the MongoDB analog of a row in a relational database, then a collection can be thought of as the analog to a table.
 
 ----------
 
