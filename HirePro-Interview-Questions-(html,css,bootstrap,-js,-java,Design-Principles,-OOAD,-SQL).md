@@ -35,7 +35,7 @@ Also, an abstract method name is followed by the abstract keyword.
 Any concrete subclass that extends the abstract class must provide an 
 implementation for abstract methods.
 
-How is an Abstract class different from an Interface?
+**How is an Abstract class different from an Interface?**
 
 Method overloading and overriding with example 
 
@@ -43,7 +43,7 @@ final keyword in variable,method and class.
 
 Final, finally and finalize same? 
 
-Diff b/w hascode and equals method
+**Diff b/w hascode and equals method**
 
 How does the throw keyword differ from the throws keyword?
 
@@ -67,7 +67,7 @@ String immutability explain
 
 What is String Pool in Java?
 
-Tell me some of the classes in collections framework
+**Tell me some of the classes in collections framework**
 
 Following are the various constituents of the collections framework:
 
@@ -81,7 +81,7 @@ Queues – Priority Queue
 
 Sets – Hash Set, Linked Hash Set, and Tree Set
 
-Please explain the various types of garbage collectors in Java?
+**Please explain the various types of garbage collectors in Java?**
 
 Serial Garbage Collector–
 
@@ -97,7 +97,7 @@ Answer: If several threads try to access a single block of code, then there is a
 
 Note: It is recommended to avoid implementing synchronization for all methods. This is because when only one thread can access the synchronized code, the next thread needs to wait. Consequently, it results in slower performance of the program.
 
-Java8
+**Java8**
 
 1.Functional programming
 
