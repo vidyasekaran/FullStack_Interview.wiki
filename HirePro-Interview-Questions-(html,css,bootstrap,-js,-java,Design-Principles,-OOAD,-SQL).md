@@ -129,6 +129,20 @@ Java8
 
 **7. Realtime working on Microservices**
 
+Role of Zuul gateway service?
+
+Where does microservices register? 
+
+Is there any provision to view all these services? 
+
+
+**Scenario**
+
+how do you pro grammatically list all the micro services?
+
+You have a service name with that how to you access another microservice? 
+
+You are invoking a chain of microservices and one of the microservices is down? how to tackle this?
 
 **8.Html,css,bootstrap,typescript strong knowledge.**
 
