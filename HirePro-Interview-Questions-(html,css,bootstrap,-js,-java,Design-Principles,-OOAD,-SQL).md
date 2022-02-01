@@ -317,9 +317,7 @@ A collection in MongoDB is a group of documents. If a document is the MongoDB an
 
 # **4. Real time working java**
 
-Program to swap two numbers
-
-Program for string reversal without using inbuilt function
+**Program for string reversal without using inbuilt function**
 
 char charArray[] = input.toCharArray();
 System.out.println("Reversed String -> ");
@@ -329,8 +327,8 @@ for(int i = charArray.length-1;i>=0; i--)
 System.out.print(charArray[i]);
 }
 
+**Program to delete duplicate from an array**
 
-Program to delete duplicate from an array
 Add to set 
 
 ArrayList duplicate = new ArrayList();
@@ -342,11 +340,13 @@ duplicate.add(1);
 duplicate.add(7);
 Set <Integer> withoutDuplicates = new LinkedHashSet<Integer>(duplicate)
 
-Program to check if the given string is a palindrome.
+**Program to check if the given string is a palindrome.**
 
-number of words in a line.
+**Program to swap two numbers**
 
-occurence of a character in line.
+**Number of words in a line.**
+
+**occurence of a character in line.**
 
 
 
