@@ -45,7 +45,6 @@ Final, finally and finalize same?
 
 Diff b/w hascode and equals method
 
-
 How does the throw keyword differ from the throws keyword?
 
 Could you explain various types of Exceptions in Java? Also, tell us about the different ways of handling them.
@@ -98,8 +97,6 @@ Answer: If several threads try to access a single block of code, then there is a
 
 Note: It is recommended to avoid implementing synchronization for all methods. This is because when only one thread can access the synchronized code, the next thread needs to wait. Consequently, it results in slower performance of the program.
 
-
-
 Java8
 
 1.Functional programming
@@ -123,9 +120,48 @@ Java8
 
 **4. Working knowledge on J2EE skills**
 
+List of basic J2EE developer skills
+
+JavaServer Pages (JSP) and servlets - JSP Working and Lifecycle of JSP?
+
+Web frameworks (e.g., Struts and Spring) - 
+
+What do you mean by IoC (Inversion of Control) Container? https://www.interviewbit.com/spring-interview-questions/
+
+ The Spring container uses Dependency Injection (DI) for managing the application components by creating objects, wiring them together along with configuring and managing their overall life cycles. The instructions for the spring container to do the tasks can be provided either by XML configuration, Java annotations, or Java code.
+
+What do you understand by Dependency Injection? https://www.interviewbit.com/spring-interview-questions/
+
+The main idea in Dependency Injection is that you don’t have to create your objects but you just have to describe how they should be created.
+
+The components and services need not be connected by us in the code directly. We have to describe which services are needed by which components in the configuration file. The IoC container present in Spring will wire them up together.
+
+Service-oriented architecture/web services (SOAP/REST)
+
+Explain REST
+
+Diff bw rest and soap
+
+Web technologies like HTML, CSS, JavaScript, and JQuery.
+
+Markup languages like XML and JSON.
+
+Object-oriented programming (OOP) concepts and patterns - Explain the patterns used?
+
 **5. Spring MVC Framework working knowledge**
 
 **6. Hands on Springboot and hibernate**
+
+https://github.com/vidyasekaran/Interview_latest/wiki/Spring-Boot
+
+1. Spring boot and its features
+
+
+2. @SpringBootApplication Annotation explain
+3. You need to execute a select statement and fetch records from a Database using hibernate. How do you go about doing this -
+Tell me the complete config required?
+
+
 
 **7. Realtime working on Microservices**
 
