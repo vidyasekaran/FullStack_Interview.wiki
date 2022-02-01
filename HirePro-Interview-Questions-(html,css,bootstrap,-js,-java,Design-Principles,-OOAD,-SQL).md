@@ -132,6 +132,7 @@ Java8
 Any starter dependencies in pom.xml ex : spring-cloud-starter-netflix-eureka-client
 
 Any configuration required in application.yml
+Any annotations used? for eureka client @EnableEurekaClient
 
 Role of Zuul gateway service?
 
