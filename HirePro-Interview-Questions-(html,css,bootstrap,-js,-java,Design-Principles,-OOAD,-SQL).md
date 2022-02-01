@@ -158,10 +158,16 @@ https://github.com/vidyasekaran/Interview_latest/wiki/Spring-Boot
 
 
 2. @SpringBootApplication Annotation explain
+
 3. You need to execute a select statement and fetch records from a Database using hibernate. How do you go about doing this -
 Tell me the complete config required?
 
+https://howtodoinjava.com/spring-boot2/hibernate-configuration-example/
 
+maven pom.xml dependencies? 
+JPA entity classes and annotation?
+Create JPA Repository?
+application.properties configuration
 
 **7. Realtime working on Microservices**
 
