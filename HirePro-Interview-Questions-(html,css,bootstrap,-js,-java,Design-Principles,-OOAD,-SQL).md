@@ -297,6 +297,12 @@ For applications that use complex logic, developers had to put in extra effort t
 2. How does an Angular application work?
 https://www.interviewbit.com/angular-interview-questions/
 
+3. Explain me about pipes?
+
+4. Steps for creating a service in angular?
+
+5. angular 2 hooks?
+
 
 # **11. Working knowledge of Mysql, Postrgres and MongoDB?**
 
