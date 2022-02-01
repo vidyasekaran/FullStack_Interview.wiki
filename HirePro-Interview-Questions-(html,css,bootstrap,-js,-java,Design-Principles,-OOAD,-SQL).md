@@ -129,11 +129,30 @@ Java8
 
 **7. Realtime working on Microservices**
 
+Any starter dependencies in pom.xml ex : spring-cloud-starter-netflix-eureka-client
+
+Any configuration required in application.yml
+
 Role of Zuul gateway service?
 
 Where does microservices register? 
 
 Is there any provision to view all these services? 
+
+1.4 Status Page and Health Indicator
+
+The status page and health indicators for a Eureka instance default to /info and /health respectively, which are the default locations of useful endpoints in a Spring Boot Actuator application.
+
+application.yml. 
+
+eureka:
+  client:
+    serviceUrl:
+    defaultZone: http://localhost:8761/eureka/
+  instance:
+    statusPageUrlPath: ${server.servletPath}/info
+    healthCheckUrlPath: ${server.servletPath}/health
+
 
 
 **Scenario**
@@ -141,6 +160,8 @@ Is there any provision to view all these services?
 how do you pro grammatically list all the micro services?
 
 You have a service name with that how to you access another microservice? 
+
+Service Discovery: Eureka Clients - https://cloud.spring.io/spring-cloud-netflix/multi/multi__service_discovery_eureka_clients.html
 
 You are invoking a chain of microservices and one of the microservices is down? how to tackle this?
 
