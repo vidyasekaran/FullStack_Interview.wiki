@@ -121,7 +121,61 @@ Java8
 8. Garbage collector in Java 8
 
 
+**4. Working knowledge on J2EE skills**
 
+**5. Spring MVC Framework working knowledge**
+
+**6. Hands on Springboot and hibernate**
+
+**7. Realtime working on Microservices**
+
+
+**8.Html,css,bootstrap,typescript strong knowledge.**
+
+Advantages of using CSS
+
+How to include CSS in webpage
+
+Diff types of selectors in Css
+
+Bootstrap version,
+Advantages of bootstrap,
+Bootstrap grid system,
+Bootstrap button group,
+
+How typescript is different from javascript.
+
+Typescript any and when to use?
+
+Diff between html and html5
+
+
+**9. Working knowledge JS. & ES6**
+
+Js is dynamically typed ex: type of variable is checked during runtime.
+
+How do u include js in html - script tag.
+
+How do u empty an array in js
+
+var arraylist=['a','b']
+arraylist=[]
+
+Why use typeof keyword
+
+What is fuction hoisting 
+
+What is implicit coercion?
+
+**10. Working knowledge of Angular2+**
+
+**11. Working knowledge of Mysql, Postrgres and MongoDB?**
+
+
+
+----------
+
+## Misc
 
 **4. Real time working java**
 
@@ -156,6 +210,8 @@ number of words in a line.
 
 occurence of a character in line.
 
+
+
 **5. Handson jsp,servlet,struts**
 
 Jsp working  
@@ -176,44 +232,6 @@ Diff
 **7. Work know Rest and soap**
 Diff bw rest and soap
 
-**8.Html,css,bootstrap,typescript strong knowledge.**
-
-Advantages of using CSS
-
-How to include CSS in webpage
-
-Diff types of selectors in Css
-
-Bootstrap version,
-Advantages of bootstrap,
-Bootstrap grid system,
-Bootstrap button group,
-
-How typescript is different from javascript.
-
-Typescript any and when to use?
-
-Diff between html and html5
-
-What is es6
-
-
-**9. Working knowledge JS.**
-
-Js is dynamically typed ex: type of variable is checked during runtime.
-
-How do u include js in html - script tag.
-
-How do u empty an array in js
-
-var arraylist=['a','b']
-arraylist=[]
-
-Why use typeof keyword
-
-What is fuction hoisting 
-
-What is implicit coercion?
 
 
 **10. SQL cmd queries**
