@@ -150,6 +150,11 @@ Object-oriented programming (OOP) concepts and patterns - Explain the patterns u
 
 **5. Spring MVC Framework working knowledge**
 
+How Spring MVC Framework works? How HTTP Request is processed?
+
+Read more: https://javarevisited.blogspot.com/2017/06/how-spring-mvc-framework-works-web-flow.html#ixzz7Jcn3Lfzh
+
+
 **6. Hands on Springboot and hibernate**
 
 https://github.com/vidyasekaran/Interview_latest/wiki/Spring-Boot
