@@ -286,6 +286,16 @@ What is implicit coercion?
 
 **10. Working knowledge of Angular2+**
 
+https://www.interviewbit.com/angular-interview-questions/
+
+1. Why were client-side frameworks like Angular introduced?
+
+For applications that use complex logic, developers had to put in extra effort to maintain separation of concerns for the app. Also, jQuery did not provide facilities for data handling across views.
+
+2. How does an Angular application work?
+https://www.interviewbit.com/angular-interview-questions/
+
+
 **11. Working knowledge of Mysql, Postrgres and MongoDB?**
 
 https://www.interviewbit.com/mongodb-interview-questions/
