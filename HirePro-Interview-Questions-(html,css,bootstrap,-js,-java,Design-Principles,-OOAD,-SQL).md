@@ -313,7 +313,7 @@ A collection in MongoDB is a group of documents. If a document is the MongoDB an
 
 ## Misc
 
-**4. Real time working java**
+# **4. Real time working java**
 
 Program to swap two numbers
 
@@ -348,7 +348,7 @@ occurence of a character in line.
 
 
 
-**5. Handson jsp,servlet,struts**
+# **5. Handson jsp,servlet,struts**
 
 Jsp working  
 
@@ -361,16 +361,16 @@ Action elements (jsp:usebean, get/setproperty)
 Script elements (scriplet <% expression <%=, declare instance variables <%!
 
 
-**6. Exp mvc,struts,jboss/was**
+# **6. Exp mvc,struts,jboss/was**
 Exp mvc 
 Diff 
 
-**7. Work know Rest and soap**
+# **7. Work know Rest and soap**
 Diff bw rest and soap
 
 
 
-**10. SQL cmd queries**
+# **10. SQL cmd queries**
 
 Syntax select , insert  update
 
@@ -378,7 +378,7 @@ How /why do u use joins in tables.
 
 Use of index
 
-**Seniors**
+# **Seniors**
 
 Tell me some of the design patterns used?
 
