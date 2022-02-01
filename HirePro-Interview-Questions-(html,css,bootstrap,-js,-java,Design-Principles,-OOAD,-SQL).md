@@ -26,7 +26,9 @@ dep inversion ( depend abstraction- depend on abstract not concrete, design such
 
 # **3. Java basic and advanced**
 
-Please explain what do you mean by an Abstract class and an Abstract method?
+**Explain me about break and continue keyword?**
+
+**Please explain what do you mean by an Abstract class and an Abstract method?**
 
 abstract class in Java is a class that can't be instantiated
 
@@ -41,7 +43,7 @@ Method overloading and overriding with example
 
 final keyword in variable,method and class. 
 
-Final, finally and finalize same? 
+**Final, finally and finalize same? **
 
 **Diff b/w hascode and equals method**
 
@@ -59,13 +61,13 @@ Using try catch
 
 Explain exception propagation?
 
-How do you make a thread in Java? Give examples. 
+**How do you make a thread in Java? Give examples**. 
 Extends thread and implements runnable
 
 
 String immutability explain
 
-What is String Pool in Java?
+**What is String Pool in Java?**
 
 **Tell me some of the classes in collections framework**
 
