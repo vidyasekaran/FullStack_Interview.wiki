@@ -13,7 +13,7 @@ aggregation( has-a, bank,employee, both entities survive individually )
 
 composition (part-of, body-heart, restricted form of aggregation, represents part of relationship  both objects depend on each other like car,engine, one cannot exist without other. Library, books.
 
-**2. Dp working knowledge ?**
+# **2. Dp working knowledge ?**
 Solid - srp, 
 
 open close (open for extension closed for modification; override and modify behaviour or pass initial parameter during startup and extend its functionaliy), 
@@ -24,7 +24,7 @@ interface seg (dont force unnecessary method implementation- create pdf report a
 
 dep inversion ( depend abstraction- depend on abstract not concrete, design such a way all modules can be separated from each other using abstract layer to bind them together ex: bean configuration in spring, dependences are externally managed thru XML) 
 
-**3. Java basic and advanced**
+# **3. Java basic and advanced**
 
 Please explain what do you mean by an Abstract class and an Abstract method?
 
@@ -118,7 +118,7 @@ Java8
 8. Garbage collector in Java 8
 
 
-**4. Working knowledge on J2EE skills**
+# **4. Working knowledge on J2EE skills**
 
 List of basic J2EE developer skills
 
@@ -148,14 +148,14 @@ Markup languages like XML and JSON.
 
 Object-oriented programming (OOP) concepts and patterns - Explain the patterns used?
 
-**5. Spring MVC Framework working knowledge**
+# **5. Spring MVC Framework working knowledge**
 
 How Spring MVC Framework works? How HTTP Request is processed?
 
 Read more: https://javarevisited.blogspot.com/2017/06/how-spring-mvc-framework-works-web-flow.html#ixzz7Jcn3Lfzh
 
 
-**6. Hands on Springboot and hibernate**
+# **6. Hands on Springboot and hibernate**
 
 https://github.com/vidyasekaran/Interview_latest/wiki/Spring-Boot
 
@@ -174,7 +174,7 @@ JPA entity classes and annotation?
 Create JPA Repository?
 application.properties configuration
 
-**7. Realtime working on Microservices**
+# **7. Realtime working on Microservices**
 
 --Any starter dependencies in pom.xml ex : spring-cloud-starter-netflix-eureka-client
 --Any configuration required in application.yml
@@ -247,7 +247,7 @@ Service Discovery: Eureka Clients - https://cloud.spring.io/spring-cloud-netflix
 You are invoking a chain of microservices and one of the microservices is down? how to tackle this?
 
 
-**8.Html,css,bootstrap,typescript strong knowledge.**
+# **8.Html,css,bootstrap,typescript strong knowledge.**
 
 Advantages of using CSS
 
@@ -267,7 +267,7 @@ Typescript any and when to use?
 Diff between html and html5
 
 
-**9. Working knowledge JS. & ES6**
+# **9. Working knowledge JS. & ES6**
 
 Js is dynamically typed ex: type of variable is checked during runtime.
 
@@ -284,7 +284,7 @@ What is fuction hoisting
 
 What is implicit coercion?
 
-**10. Working knowledge of Angular2+**
+# **10. Working knowledge of Angular2+**
 
 https://www.interviewbit.com/angular-interview-questions/
 
@@ -296,7 +296,7 @@ For applications that use complex logic, developers had to put in extra effort t
 https://www.interviewbit.com/angular-interview-questions/
 
 
-**11. Working knowledge of Mysql, Postrgres and MongoDB?**
+# **11. Working knowledge of Mysql, Postrgres and MongoDB?**
 
 https://www.interviewbit.com/mongodb-interview-questions/
 
