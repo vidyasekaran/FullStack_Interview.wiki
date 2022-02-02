@@ -223,7 +223,9 @@ application.properties configuration
 # **7. Realtime working on Microservices and SpringCloud**
 
 --Any starter dependencies in pom.xml ex : spring-cloud-starter-netflix-eureka-client
+
 --Any configuration required in application.yml
+
 --Any annotations used? for eureka client @EnableEurekaClient
 
 ## What is Spring Cloud?
