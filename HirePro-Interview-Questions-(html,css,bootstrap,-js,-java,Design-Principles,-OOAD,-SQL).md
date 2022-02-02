@@ -157,17 +157,61 @@ How Spring MVC Framework works? How HTTP Request is processed?
 Read more: https://javarevisited.blogspot.com/2017/06/how-spring-mvc-framework-works-web-flow.html#ixzz7Jcn3Lfzh
 
 
-# **6. Hands on Springboot and hibernate**
+# **6. Hands on Springboot**
 
-https://github.com/vidyasekaran/Interview_latest/wiki/Spring-Boot
+## 1. Spring boot and its features
 
-1. Spring boot and its features
+a. Create Standalone Spring applications.
+
+b. Embedded Tomcat,Jetty.
+
+c. Provide Opinionated 'starter' dependencies to simplify your build configuration.
+
+d. Automatically configure Spring and 3rd party libraries whenever possible.
+
+e. Provide production-ready features such as metrics, auditing, health checks. You can choose to manage and monitor your application by using HTTP endpoints or with JMX. The recommended way to enable the features is to add a dependency on the spring-boot-starter-actuator ‘Starter’.
 
 
-2. @SpringBootApplication Annotation explain
+## 2. what are all the different features the annotations @SpringBootApplication takes care of ?
 
-3. You need to execute a select statement and fetch records from a Database using hibernate. How do you go about doing this -
-Tell me the complete config required?
+### 2.1 ask functionality of each annotation?
+
+@EnableAutoConfiguration: enable Spring Boot’s auto-configuration mechanism 
+
+@ComponentScan: enable @Component scan on the package where the application is located (see the best practices) 
+
+@Configuration: allow to register extra beans in the context or import additional configuration classes
+
+## 3. You have below mail configuration in property file how do you read these values in springboot ? https://www.baeldung.com/configuration-properties-in-spring-boot
+
+You need to need annotations like below
+
+@Configuration - ** @Configuration so that Spring creates a Spring bean in the application context** @ConfigurationProperties(prefix = "mail") public class ConfigProperties {
+
+private String hostName;
+private int port;
+private String from;
+
+// standard getters and setters
+}
+
+#Simple properties mail.hostname=host@mail.com mail.port=9000 mail.from=mailer@mail.com
+
+## 4. How to reload my changes in code without having to restart server?
+
+This can be achieved using DEV Tools.
+
+You only need to add devtool dependency in pom.xml and yml file property:
+
+org.springframework.boot spring-boot-devtools true
+What is Actuator in Spring Boot? https://www.baeldung.com/spring-boot-actuators#:~:text=Actuator%20is%20mainly%20used%20to,us%20out%20of%20the%20box.
+Actuator is mainly used to expose operational information about the running application — health, metrics, info, dump, env, etc. It uses HTTP endpoints or JMX beans to enable us to interact with it. Thus, the only two available by default are /health and /info.
+
+org.springframework.boot spring-boot-starter-actuator
+
+
+## 5. You need to execute a select statement and fetch records from a Database using hibernate. How do you go about doing this -
+## Tell me the complete config required?
 
 https://howtodoinjava.com/spring-boot2/hibernate-configuration-example/
 
