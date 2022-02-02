@@ -116,8 +116,7 @@ no-argument static factory method to instantiate another bean.
 @ComponentScan: enable @Component scan on the package where the application is located (see the best practices)
 @Configuration: allow to register extra beans in the context or import additional configuration classes
 
-
-# 3. You have below mail configuration in property file how do you read these values in springboot ?
+**3. You have below mail configuration in property file how do you read these values in springboot ?**
 https://www.baeldung.com/configuration-properties-in-spring-boot
 
 
@@ -141,12 +140,28 @@ mail.port=9000
 mail.from=mailer@mail.com
 
 
-3. How to reload my changes on Spring Boot without having to restart server?
+3. How to reload my changes in code without having to restart server?
+
    This can be achieved using DEV Tools. 
 
-4. What is Actuator in Spring Boot?
+You only need to add devtool dependency in pom.xml and yml file property:
 
-Spring boot actuator is one of the important feature in spring boot framework. Spring boot actuator helps you to access the current state of the running application in production environment.
+ <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-devtools</artifactId>
+        <optional>true</optional>
+    </dependency>
+
+4. What is Actuator in Spring Boot?
+https://www.baeldung.com/spring-boot-actuators#:~:text=Actuator%20is%20mainly%20used%20to,us%20out%20of%20the%20box.
+
+Actuator is mainly used to expose operational information about the running application — health, metrics, info, dump, env, etc. It uses HTTP endpoints or JMX beans to enable us to interact with it. Thus, the only two available by default are /health and /info.
+
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-actuator</artifactId>
+</dependency>
+
 
 
 # MongoDB
