@@ -108,9 +108,38 @@ no-argument static factory method to instantiate another bean.
 
 1. Spring boot and its features
 
-2. What is the function of using @SpringBootApplication Annotation
+2. what are all the different features the annotations  @SpringBootApplication  takes care of ? 
 
-@SpringBootApplication // same as @Configuration @EnableAutoConfiguration @ComponentScan
+2.1 ask functionality of each annotation?
+
+@EnableAutoConfiguration: enable Spring Boot’s auto-configuration mechanism
+@ComponentScan: enable @Component scan on the package where the application is located (see the best practices)
+@Configuration: allow to register extra beans in the context or import additional configuration classes
+
+
+# 3. You have below mail configuration in property file how do you read these values in springboot ?
+https://www.baeldung.com/configuration-properties-in-spring-boot
+
+
+You need to need annotations like below
+
+@Configuration   - ** @Configuration so that Spring creates a Spring bean in the application context**
+@ConfigurationProperties(prefix = "mail")
+public class ConfigProperties {
+    
+    private String hostName;
+    private int port;
+    private String from;
+
+    // standard getters and setters
+}
+
+
+#Simple properties
+mail.hostname=host@mail.com
+mail.port=9000
+mail.from=mailer@mail.com
+
 
 3. How to reload my changes on Spring Boot without having to restart server?
    This can be achieved using DEV Tools. 
