@@ -396,16 +396,6 @@ A collection in MongoDB is a group of documents. If a document is the MongoDB an
 
 ### **Program to check if the given string is a palindrome**
 
-### **Number of words in a line.**
-
-String str = "geekss for geekss";
-
-String[] arrOfStr = str.split(" ");
- 
-for (String a : arrOfStr)
-
-System.out.println(a);
-    
 ### **Program for string reversal without using inbuilt function**
 
 char charArray[] = input.toCharArray();
@@ -418,6 +408,17 @@ for(int i = charArray.length-1;i>=0; i--)
 System.out.print(charArray[i]);
 
 }
+
+### **Number of words in a line.**
+
+String str = "geekss for geekss";
+
+String[] arrOfStr = str.split(" ");
+ 
+for (String a : arrOfStr)
+
+System.out.println(a);
+    
 
 ### **occurence of a character in line.**
 
