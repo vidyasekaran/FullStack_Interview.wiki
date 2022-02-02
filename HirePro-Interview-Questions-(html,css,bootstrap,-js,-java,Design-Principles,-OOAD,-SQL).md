@@ -220,15 +220,27 @@ JPA entity classes and annotation?
 Create JPA Repository?
 application.properties configuration
 
-# **7. Realtime working on Microservices**
+# **7. Realtime working on Microservices and SpringCloud**
 
 --Any starter dependencies in pom.xml ex : spring-cloud-starter-netflix-eureka-client
 --Any configuration required in application.yml
 --Any annotations used? for eureka client @EnableEurekaClient
 
-Role of Zuul gateway service?
+## What is Spring Cloud?
+https://spring.io/projects/spring-cloud
 
-Where does microservices register? 
+Spring Cloud provides tools for developers to quickly build some of the common patterns in distributed systems (e.g. configuration management, service discovery, circuit breakers, intelligent routing, micro-proxy, control bus, one-time tokens, global locks, leadership election, distributed sessions, cluster state). Coordination of distributed systems leads to boiler plate patterns, and using Spring Cloud developers can quickly stand up services and applications that implement those patterns. 
+
+## Explain Microservices Architecture? / Diff b/w Microservices Archi  and Monolith?
+
+## Microservices pattern - APIGateway / Circuit Breaker/ 
+
+https://microservices.io/patterns/microservices.html
+
+## Role of Eureka Server in microservices architecture?  Where does microservices register? 
+
+## Role of Zuul gateway service?
+
 
 Is there any provision to view all these services? 
 
@@ -249,7 +261,17 @@ eureka:
 
 **Scenario**
 
-how do you pro grammatically list all the micro services? https://www.studytonight.com/post/service-discovery-using-eureka-in-spring-microservices
+## How does the client of a service - the API gateway or another service - discover the location of a service instance?
+
+Client Side Discovery - When making a request to a service, the client obtains the location of a service instance by querying a Service Registry, which knows the locations of all service instances.
+https://microservices.io/patterns/**client-side-discovery.html**
+
+Server Side Discovery - When making a request to a service, the client makes a request via a router (a.k.a load balancer) that runs at a well known location. The router queries a service registry, which might be built into the router, and forwards the request to an available service instance.
+https://microservices.io/patterns/**server-side-discovery.html**
+
+## how do you pro grammatically list all the micro services? https://www.studytonight.com/post/service-discovery-using-eureka-in-spring-microservices
+
+Below is client side service discovery
 
    @Autowired
    DiscoveryClient discoveryClient;
