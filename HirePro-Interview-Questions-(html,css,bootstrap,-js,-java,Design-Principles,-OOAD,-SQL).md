@@ -6,7 +6,8 @@ https://hackr.io/blog/java-interview-questions
 
 Explain oops concepts.
 
-Oops-Abstraction,encapsulation, inheritance, polymorphism. 
+# Explain Oops-Abstraction,encapsulation, inheritance, polymorphism. How do u achieve these in java?
+
 Ooad-association ( relationship between 2 class, association can be 1 -1, 1 to many, many to one, many to many, 
 
 aggregation( has-a, bank,employee, both entities survive individually ) 
@@ -14,7 +15,9 @@ aggregation( has-a, bank,employee, both entities survive individually )
 composition (part-of, body-heart, restricted form of aggregation, represents part of relationship  both objects depend on each other like car,engine, one cannot exist without other. Library, books.
 
 # **2. Dp working knowledge ?**
-Solid - srp, 
+
+
+# Explain Solid principles and how do you implement in java
 
 open close (open for extension closed for modification; override and modify behaviour or pass initial parameter during startup and extend its functionaliy), 
 
@@ -27,6 +30,22 @@ dep inversion ( depend abstraction- depend on abstract not concrete, design such
 # **3. Java basic and advanced**
 
 **Explain me about break and continue keyword?**
+
+**Synchronise keyword usage** 
+
+**How do you create thread, how do you execute thread in java 8**
+
+**Diff b/w hascode and equals method**
+
+**final keyword in variable,method and class.**
+
+**You are pulling complete data from 2 tables Employee and Bank detail to process 
+this which collection do u use and how do you process this data**
+
+**You have Aadhar number and detail of complete detail of person. somebody enter Aadhar 
+Then you need to display person detail which collection you use and how you process this?**
+
+——————————
 
 **Please explain what do you mean by an Abstract class and an Abstract method?**
 
@@ -41,11 +60,8 @@ implementation for abstract methods.
 
 Method overloading and overriding with example 
 
-final keyword in variable,method and class. 
-
 **Final, finally and finalize same? **
 
-**Diff b/w hascode and equals method**
 
 How does the throw keyword differ from the throws keyword?
 
