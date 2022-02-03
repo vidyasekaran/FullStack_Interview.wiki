@@ -211,7 +211,12 @@ private String from;
 // standard getters and setters
 }
 
-#Simple properties mail.hostname=host@mail.com mail.port=9000 mail.from=mailer@mail.com
+#Simple properties 
+mail.hostname=host@mail.com 
+
+mail.port=9000 
+
+mail.from=mailer@mail.com
 
 ## 4. How to reload my changes in code without having to restart server?
 
@@ -226,7 +231,8 @@ Actuator is mainly used to expose operational information about the running appl
 org.springframework.boot spring-boot-starter-actuator
 
 
-## 5. You need to execute a select statement and fetch records from a Database using hibernate. How do you go about doing this -
+## 5. You need to execute a select statement and fetch records from a Database using hibernate. How do you go about doing this I spring boot and hibernate /jpa ##
+
 ## Tell me the complete config required?
 
 https://howtodoinjava.com/spring-boot2/hibernate-configuration-example/
@@ -436,7 +442,7 @@ for (String a : arrOfStr)
 System.out.println(a);
     
 
-### **occurence of a character in line.**
+### **number of characters or occurrence of a character in line.**
 
 
 ### **Program to delete duplicate from an array**
