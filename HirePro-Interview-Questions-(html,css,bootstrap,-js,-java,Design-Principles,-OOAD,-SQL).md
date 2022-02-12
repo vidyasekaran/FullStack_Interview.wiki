@@ -480,24 +480,24 @@ There are three types of directives:
 
 like import we have many attributes such as contentType, buffer, errorPage
 
-**<%@ page import="java.util.Date" %>  **
-**Today is: <%= new Date() %>  **
+**<%@ page import="java.util.Date" %>**
+**Today is: <%= new Date() %>**
 
 
-**include directive  - The include directive is used to include the contents of any resource it may be jsp file, html file or text file. **
+**include directive  - The include directive is used to include the contents of any resource it may be jsp file, html file or text file.**
 
-**<%@ include file="header.html" %>  **
+**<%@ include file="header.html" %>**
   
-**Today is: <%= java.util.Calendar.getInstance().getTime() %>  **
+**Today is: <%= java.util.Calendar.getInstance().getTime() %>**
   
-**</body>  **
+**</body>**
 
 
 **taglib directive - The JSP taglib directive is used to define a tag library that defines many tags. We use the TLD (Tag Library Descriptor) file to define the tags.**
 
-**<%@ taglib uri="http://www.javatpoint.com/tags" prefix="mytag" %>  **
+**<%@ taglib uri="http://www.javatpoint.com/tags" prefix="mytag" %>**
   
-**<mytag:currentDate/>  **
+**<mytag:currentDate/>**
 
 
 Action elements (jsp:usebean, get/setproperty)
