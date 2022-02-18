@@ -35,7 +35,9 @@ dep inversion ( depend abstraction- depend on abstract not concrete, design such
 
 **How do you create thread, how do you execute thread in java 8**
 
-**Diff b/w hascode and equals method**
+**Diff b/w hashcode and equals method - 
+What if If two Objects are equal, according to the equals(Object) method, 
+then hashCode() method must produce the same Integer on each of the two Objects.**
 
 **final keyword in variable,method and class.**
 
