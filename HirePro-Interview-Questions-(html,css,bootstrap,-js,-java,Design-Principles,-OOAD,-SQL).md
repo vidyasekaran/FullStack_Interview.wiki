@@ -418,6 +418,33 @@ A collection in MongoDB is a group of documents. If a document is the MongoDB an
 
 # **4. Real time working java**
 
+### **Add 2 numbers stored as string in java**
+
+String a="21";
+String b="54";
+
+String result;
+try{
+ int value = Integer.parseInt(a)+ Integer.parseInt(b);
+ result = String. valueOf(value) ;
+}catch(NumberFormatException ex){
+ //either a or b is not a number
+ result = "Invalid input";
+}
+
+### Split a line in java 
+
+public class SplitExample {
+   public static void main(String[] args) {
+      String str = "Hi how are you welcome to Tutorialspoint";
+      String words[] = str.split(" ");
+      for(String token : words) {
+         System.out.println(token);
+      }
+   }
+}
+
+
 ### **Program to check if the given string is a palindrome**
 
 ### **Program for string reversal without using inbuilt function**
