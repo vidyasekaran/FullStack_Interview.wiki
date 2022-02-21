@@ -13,63 +13,55 @@ https://www.uxbooth.com/articles/complete-beginners-guide-to-information-archite
 
 # JAVA Questions
 
-Explain me about break and continue keyword?
+1. Explain me about break and continue keyword?
 
-final keyword in variable,method and class.
+2. final keyword in variable,method and class.
 
+3. Diff b/w hashcode and equals method - What if If two Objects are equal, according to the equals(Object) method, then hashCode() method must produce the same Integer on each of the two Objects.
 
-Diff b/w hashcode and equals method - What if If two Objects are equal, according to the equals(Object) method, then hashCode() method must produce the same Integer on each of the two Objects.
+4. Please explain what do you mean by an Abstract class and an Abstract method?
 
-
-Synchronise keyword usage
-
-How do you create thread, how do you execute thread in java 8
-
-Scenario based questions
-
-You are pulling complete data from 2 tables Employee and Bank detail to process this which collection do u use and how do you process this data
-
-You have Aadhar number and detail of complete detail of person. somebody enter Aadhar Then you need to display person detail which collection you use and how you process this?
-
-——————————
-
-Please explain what do you mean by an Abstract class and an Abstract method?
-
-abstract class in Java is a class that can't be instantiated
+5. abstract class in Java is a class that can't be instantiated
 
 Also, an abstract method name is followed by the abstract keyword.
 
 Any concrete subclass that extends the abstract class must provide an implementation for abstract methods.
 
-How is an Abstract class different from an Interface?
+6. How is an Abstract class different from an Interface?
 
-Method overloading and overriding with example
+7. Method overloading and overriding with example
 
-**Final, finally and finalize same? **
+8. Final, finally and finalize same? 
 
-How does the throw keyword differ from the throws keyword?
+9. How does the throw keyword differ from the throws keyword?
 
-Could you explain various types of Exceptions in Java? Also, tell us about the different ways of handling them.
+10. Could you explain various types of Exceptions in Java? Also, tell us about the different ways of handling them.
 
-Checked Exceptions And unChecked Exceptions
+11. Checked Exceptions And unChecked Exceptions
 
-Exceptions in Java are handled in two ways:
+12. Exceptions in Java are handled in two ways:
 
-Declaring the throws keyword - public void add() throws Exception
+13. Declaring the throws keyword - public void add() throws Exception
 
-Using try catch
+14. Using try catch
 
-Explain exception propagation?
+15. Explain exception propagation?
 
-How do you make a thread in Java? Give examples. Extends thread and implements runnable
+16. How do you make a thread in Java? Give examples. Extends thread and implements runnable
 
-String immutability explain
+17. String immutability explain
 
-What is String Pool in Java?
+`8. What is String Pool in Java?
 
-Tell me some of the classes in collections framework
+# Advanced Java
 
-Following are the various constituents of the collections framework:
+1. Synchronise keyword usage
+
+2. How do you create thread, how do you execute thread in java 8
+
+3. Tell me some of the classes in collections framework
+
+4. Following are the various constituents of the collections framework:
 
 Classes – Array List, Linked List, Lists, and Vector
 
@@ -81,7 +73,8 @@ Queues – Priority Queue
 
 Sets – Hash Set, Linked Hash Set, and Tree Set
 
-Please explain the various types of garbage collectors in Java?
+5. Please explain the various types of garbage collectors in Java?
+
 
 Serial Garbage Collector–
 
@@ -91,11 +84,12 @@ CMS Garbage Collector–
 
 G1 Garbage Collector –
 
-What do you understand by Synchronization in Java? What is its most significant disadvantage?
+6. What do you understand by Synchronization in Java? What is its most significant disadvantage?
 
 Answer: If several threads try to access a single block of code, then there is an increased chance of producing inaccurate results. Synchronization is used to prevent this.
 
 Note: It is recommended to avoid implementing synchronization for all methods. This is because when only one thread can access the synchronized code, the next thread needs to wait. Consequently, it results in slower performance of the program.
+
 
 #  Java 8 features
 
@@ -125,6 +119,12 @@ b) Parallel Garbage Collector
 c) CMS Garbage collector: 
 
 d) G1 Garbage Collector: Firstly G1 Garbage Collector is introduced in JDK 7. Initially, It was designed to provide better support for larger heap memory application. G1 Garbage Collector is the default garbage collection of Java 9.
+
+Scenario based questions
+
+You are pulling complete data from 2 tables Employee and Bank detail to process this which collection do u use and how do you process this data
+
+You have Aadhar number and detail of complete detail of person. somebody enter Aadhar Then you need to display person detail which collection you use and how you process this?
 
 
 
