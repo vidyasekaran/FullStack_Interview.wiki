@@ -75,16 +75,18 @@ Decoupling , Componentization, Business Capabilities, Team autonomy, Continuous 
 
 # Spring 
 
-1. What is the main use of Core Container module in Spring framework?
+1. What is Spring Framework?
+
+2. What is the main use of Core Container module in Spring framework?
 
 Its main use is to provide Dependency Injection (DI) and Inversion
 of control (IOC) features.
 
-2. What is Dependency Injection means?
+3. What is Dependency Injection means?
 
-3. What is Inversion of Control means?
+4. What is Inversion of Control means?
 
-4. What is the use of BeanFactory in Spring framework?
+5. What is the use of BeanFactory in Spring framework?
 
 BeanFactory is the main class that helps in implementing Inversion of Control pattern in Spring. It is based on the factory design
 pattern. It separates the configuration and dependencies of an application from the rest of application code. Implementations 
@@ -161,6 +163,17 @@ Actuator is mainly used to expose operational information about the running appl
     <groupId>org.springframework.boot</groupId>
     <artifactId>spring-boot-starter-actuator</artifactId>
 </dependency>
+
+# Hibernate 
+
+https://www.interviewbit.com/hibernate-interview-questions/
+
+
+1. Why ORM?
+
+2. What is the difference between first level cache and second level cache?
+
+3. Can you explain what is lazy loading in hibernate?
 
 
 
