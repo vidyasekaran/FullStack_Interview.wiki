@@ -1,16 +1,3 @@
-# Application Architecture
-
-https://www.redhat.com/en/topics/cloud-native-apps/what-is-an-application-architecture
-
-An application architecture describes the patterns and techniques used to design and build an application. 
-
-# Information Architecture
-
-https://www.uxbooth.com/articles/complete-beginners-guide-to-information-architecture/
-
-
-
-
 # JAVA Questions
 
 1. Explain me about break and continue keyword?
