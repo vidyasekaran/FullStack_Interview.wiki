@@ -97,7 +97,7 @@ Answer: If several threads try to access a single block of code, then there is a
 
 Note: It is recommended to avoid implementing synchronization for all methods. This is because when only one thread can access the synchronized code, the next thread needs to wait. Consequently, it results in slower performance of the program.
 
-Java 8 features
+#  Java 8 features
 
 
 1.Default methods in interfaces.
