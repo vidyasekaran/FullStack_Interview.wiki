@@ -242,9 +242,27 @@ https://www.interviewbit.com/hibernate-interview-questions/
 
 1. Why ORM?
 
-2. What is the difference between first level cache and second level cache?
+2. What is hibernate caching?
 
-3. Can you explain what is lazy loading in hibernate?
+3. What is the difference between first level cache and second level cache?
+
+4. Can you explain what is lazy loading in hibernate?
+
+5. Differentiate between get() and load() in Hibernate session
+
+   https://www.interviewbit.com/hibernate-interview-questions/#get()-load()-methods
+
+6. Does Hibernate support Native SQL Queries?
+
+https://www.interviewbit.com/hibernate-interview-questions/#difference-between-setmaxresults()-and-setfetchsize()
+
+Query query = session.createSQLQuery( "select * from interviewbit_employee ibe where ibe.fullName = :fullName")
+                   .addEntity(InterviewBitEmployee.class)
+                   .setParameter("fullName", "Hibernate"); //named parameters
+List result = query.list();
+
+
+
 
 
 
