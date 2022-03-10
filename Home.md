@@ -52,7 +52,7 @@ Any concrete subclass that extends the abstract class must provide an implementa
 
 17. String immutability explain
 
-String str="English is the most popular language in the world";
+**String str="English is the most popular language in the world";**
 
 `8. What is String Pool in Java?
 
