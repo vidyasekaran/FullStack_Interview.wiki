@@ -2,6 +2,20 @@
 
 1. Explain me about break and continue keyword?
 
+for(int i=0;i<10;i++)
+{
+  if(i>5)
+  break;
+S.o.println("Value of i"+i);
+}
+
+for(int i=0;i<10;i++)
+{
+  if(i>5)
+  continue;
+S.o.println("Value of i"+i);
+}
+
 2. final keyword in variable,method and class.
 
 3. Diff b/w hashcode and equals method - What if If two Objects are equal, according to the equals(Object) method, then hashCode() method must produce the same Integer on each of the two Objects.
@@ -37,6 +51,8 @@ Any concrete subclass that extends the abstract class must provide an implementa
 16. How do you make a thread in Java? Give examples. Extends thread and implements runnable
 
 17. String immutability explain
+
+String str="English is the most popular language in the world";
 
 `8. What is String Pool in Java?
 
