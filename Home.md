@@ -141,6 +141,42 @@ You have Aadhar number and detail of complete detail of person. somebody enter A
   12) What is RESTful web services?
   13) What are the advantages of RESTful web services?
   14) What is the difference between SOAP and REST web services?
+  35) Explain different HTTP methods supported by RESTful web services?
+
+
+# J2EE
+https://www.interviewbit.com/j2ee-interview-questions/
+
+3. What are some of the technologies provided by the J2EE platform?
+
+Java API for XML-Based RPC (JAX-RPC)
+
+Java Server Pages (JSP):
+
+Java Servlets:
+
+Enterprise Java Beans (EJB):
+
+J2EE Connector Architecture:
+
+J2EE Deployment API
+
+Java Management Extensions (JMX):
+
+J2EE Authorization Contract for Containers (JACC):
+
+Java API for XML Registries (JAXR): 
+
+Java Message Service (JMS): 
+
+Java Naming and Directory Interface (JNDI):
+
+Java Transaction API (JTA):
+
+Common Object Request Broker Architecture (CORBA): 
+
+JDBC data access API: 
+
 
 
 
