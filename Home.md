@@ -129,6 +129,21 @@ You are pulling complete data from 2 tables Employee and Bank detail to process 
 
 You have Aadhar number and detail of complete detail of person. somebody enter Aadhar Then you need to display person detail which collection you use and how you process this?
 
+# WebServices
+
+  https://www.javatpoint.com/web-services-interview-questions
+  
+  1) What is Web Service?
+  2) How does a web service work?
+  3) What are the advantages of web services?
+  4) What are the different types of web services?
+
+  12) What is RESTful web services?
+  13) What are the advantages of RESTful web services?
+  14) What is the difference between SOAP and REST web services?
+
+
+
 
 
 # MicroServices
