@@ -4,7 +4,9 @@ https://hackr.io/blog/java-interview-questions
 
 # **1. Oops, ooad knowledge.**
 
-Explain oops concepts.
+Explain oops concepts
+
+Coding test : Please show example of Overloading and Overriding via sample coding.
 
 # Explain Oops-Abstraction,encapsulation, inheritance, polymorphism. How do u achieve these in java?
 
@@ -30,6 +32,13 @@ dep inversion ( depend abstraction- depend on abstract not concrete, design such
 # **3. Java basic and advanced**
 
 **Explain me about break and continue keyword?**
+
+for(int i=0;i<10;i++)
+   {
+     if(i>5)
+     break; // continue;
+    System.out.println("Value of i is :"+i);
+  }
 
 **Synchronise keyword usage** 
 
@@ -85,6 +94,11 @@ Extends thread and implements runnable
 
 String immutability explain
 
+Coding Sample : Concat a string and ask candidate what happens when you do this?
+Coding sample : Provide a string like below and ask logic to find number of words?
+
+String str ="English is the most widely spoken language in the world";
+
 **What is String Pool in Java?**
 
 **Tell me some of the classes in collections framework**
@@ -100,6 +114,8 @@ Maps – HashMap, HashTable, LinkedHashMap, and TreeMap
 Queues – Priority Queue
 
 Sets – Hash Set, Linked Hash Set, and Tree Set
+
+Coding Sample : Store department and all students registered in that department in java collection?
 
 **Please explain the various types of garbage collectors in Java?**
 
