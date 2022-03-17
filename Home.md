@@ -144,7 +144,8 @@ You have Aadhar number and detail of complete detail of person. somebody enter A
   35) Explain different HTTP methods supported by RESTful web services?
 
 
-# J2EE
+# J2EE - Java/J2EE Technologies (JSP, Servlets / filters / Interceptors, JNDI, JMS)
+
 https://www.interviewbit.com/j2ee-interview-questions/
 
 3. What are some of the technologies provided by the J2EE platform?
