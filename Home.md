@@ -199,16 +199,27 @@ Decoupling , Componentization, Business Capabilities, Team autonomy, Continuous 
    Can you explain? 
 
 1.Service Discovery (consul,eureka). (**discovery**) 
+
 2.API Gateway (Zuul) ( **Communication**) 
+
 3.Access Token (**JWT Token handled in Zuul gateway**) 
+
 4.Circuit Breaker (**Hystrix**) 
+
 5.Externalized configuration 
+
 6.Exception tracking @Controller Advice AOP) 
+
 7.Log aggregation (@Controller Advice AOP used,logback, spring cloud slueth (provide traceid,spanid) 
-8.Health Check API (Spring Boot Actuator) 
+
+8.Health Check API (Spring Boot Actuator)
+ 
 9.Decompose by business capability 
-10.Database per service 
+
+10.Database per service
+ 
 11.Multiple service instances per host
+
 
 5. Explain me about 12 Factor?
 
