@@ -341,6 +341,22 @@ Query query = session.createSQLQuery( "select * from interviewbit_employee ibe w
 List result = query.list();
 
 
+# Maven
+
+https://www.geeksforgeeks.org/maven-lifecycle-and-basic-maven-commands/
+
+1. What is Maven?
+
+Maven is a powerful project management tool that is based on POM (project object model), used for projects build, dependency and documentation. It is a tool that can be used for building and managing any Java-based project. Maven makes the day-to-day work of Java developers easier and helps with the building and running of any Java-based project.
+
+2. Explain maven lifecylce and Steps?
+
+Maven Lifecycle: Below is a representation of the default Maven lifecycle and its 8 steps: Validate, Compile, Test, Package, Integration test, Verify, Install and Deploy.
+
+3. Tell me some of the maven commands?
+
+Maven Commands:  mvn clean ,  mvn install, mvn compile
+
 
 
 
