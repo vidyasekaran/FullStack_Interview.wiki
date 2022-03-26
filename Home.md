@@ -484,6 +484,17 @@ Instance store instance store provides temporary block-level storage for your in
 
 # CI/CD
 
+CI/CD 
+
+Build and Deployment using Docker 
+
+Jenkin Pipeline 
+
+Blue Green Deployment 
+
+Basics of Docker Image 
+
+
 https://www.qfles.com/interview-question/ci-cd-pipeline-interview-questions
 
 1. What is CI/CD Pipeline? Why to use it? When to use it?
