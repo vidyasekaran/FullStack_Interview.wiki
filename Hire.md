@@ -1,0 +1,16 @@
+S.no	Name	Client	Date time	Status
+1	Rabindra Kumar Verma.	TataNexarc 	Sat Feb 12, 2022 10am – 10:45am (IST)	Rejected
+2	Ganesh MM	TataNexarc 	10:45AM Saturday, 12 February 2022	Rejected
+3	Savita B Shivanaikar.	TataNexarc 	Sat Feb 12, 2022 11:30am – 12:15pm (IST)	Rejected
+				
+4	Mukesh Thakare	TataNexarc 	Sat Feb 12, 2022 1:45pm – 2:30pm (IST)	Selected
+5	SAURAB S SAHUKAR	TataNexarc 	Sat Feb 12, 2022 2:30pm – 3:15pm (IST	Rejected
+6	Vishal Kumar Biswakarma	TataNexarc 	Sat Feb 12, 2022 4pm – 4:45pm (IST)	Selected
+				
+7	Mrunali Potkar	TataNexarc 	19th Feb,2022/ Saturday 1215	Rejected
+8	Vicky Vanshiv	TataNexarc 	19th Feb,2022/ Saturday	Rejected
+9	Debasis Nayak	TataNexarc 	19th Feb,2022/ Saturday 3.30 - 4.15	Rejected
+				
+10	Swayamprabha Shirsath	TataNexarc 	05-03-2022	selected
+11	Ravi Prasad	TataNexarc 	12-03-2033	rejected
+12	Bhavana Dharmal	TataNexarc 	26-03-2022	seleced
