@@ -1,20 +1,51 @@
 
 https://www.interviewbit.com/devops-interview-questions/
 
+1. Introduce yourself 
 
-1.Who is a DevOps engineer?
+2. What tasks you performed in last 2 projects?
 
-2.Why DevOps has become famous?
+3. What tools and frameworks you used in devops?
 
-3.What is the use of SSH?
+4. Do you have any knowledge of cloud?
 
-4.What is configuration management?
+5. What is a DevOps? and why has it become popular?
+
+6. What is the use of SSH?
+
+7. What is Continuous Integration (CI)? why is CI required?
+
+8. What is Continuous deployment (CD) ? why is CD required?
+
+9. You have been given access to a development environment and you been tasked to setup CI/CD? How do you go about achieving this?
+
+10. Differentiate between Continuous Deployment and Continuous Delivery?
+
+11. What is configuration management?
+
+12. Can you explain the “infrastructure as code” (IaC) concept?
+
+13. What is Blue/Green Deployment Pattern?
+
+Scenario based questions
+
+1. How can I change an EBS volume type and increase a volume size?
+
+2. I just created an EBS volume but I’m not able to attach it to my EC2 instance. how can you resolve it?
+
+4. You have two servers (X & Y) in your AWS account and you have allowed ssh access between both of them but you are unable to ping from each other. What could be reason and how would you resolve it?
+
+Ans : Possibly, ICMP protocol is not allowed between them in security groups, allow the same . In case ICMP are allowed in security groups. Then allow ICMP on the NACLs.
+
+5. How will you configure password login on your AWS EC2 instance?
+
+================
+
+
 
 5.What is the importance of having configuration management in DevOps?
 
 6.What does CAMS stand for in DevOps?
-
-7.What is Continuous Integration (CI)?
 
 8.Why is Continuous Integration needed?
 
@@ -22,13 +53,10 @@ https://www.interviewbit.com/devops-interview-questions/
 
 10.What are the three important DevOps KPIs?
 
-Intermediate Interview Questions
-
 11.Explain the different phases in DevOps methodology.
 
 12.How is DevOps different than the Agile Methodology?
 
-13.Differentiate between Continuous Deployment and Continuous Delivery?
 
 14.What can you say about antipatterns of DevOps?
 
