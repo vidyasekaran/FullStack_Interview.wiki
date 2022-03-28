@@ -70,9 +70,11 @@ https://www.interviewbit.com/jenkins-interview-questions/
 
 3. What is a Jenkins Pipeline?
 
+4. What are the ways to trigger a Jenkins Job/Pipeline?
 
+5. How Jenkins knows when to execute a Scheduled job/pipeline and how it is triggered?
 
-
+6. What is a Jenkins Shared Library and how it is useful?
 
 
 Scenario based questions
