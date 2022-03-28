@@ -27,6 +27,54 @@ https://www.interviewbit.com/devops-interview-questions/
 
 13. What is Blue/Green Deployment Pattern?
 
+## Kubernetes 
+
+https://www.interviewbit.com/kubernetes-interview-questions/
+
+1. What's Kubernetes?
+
+2. How do we control the resource usage of POD?
+
+3. What are the various K8's services running on nodes and describe the role of each service?
+
+Executor node: (This runs on master node)
+
+Kube-proxy:
+
+kubelet:
+
+
+Master services:
+
+Kube-apiserver:
+
+Kube-scheduler:
+
+Kube-controller-manager: 
+
+
+4. What is the role of Load Balance in Kubernetes?
+
+5. How to monitor the Kubernetes cluster?
+
+Prometheus is used for Kubernetes monitoring. 
+
+## Jenkins
+
+https://www.interviewbit.com/jenkins-interview-questions/
+
+
+1. What is Jenkins? What are the common use cases Jenkins is used for?
+
+2. What is a Jenkins job?
+
+3. What is a Jenkins Pipeline?
+
+
+
+
+
+
 Scenario based questions
 
 1. How can I change an EBS volume type and increase a volume size?
