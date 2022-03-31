@@ -145,7 +145,17 @@ You have Aadhar number and detail of complete detail of person. somebody enter A
   12) What is RESTful web services?
   13) What are the advantages of RESTful web services?
   14) What is the difference between SOAP and REST web services?
-  35) Explain different HTTP methods supported by RESTful web services?
+  15) Explain different HTTP methods supported by RESTful web services?
+
+  https://www.educative.io/blog/rest-api-interview-questions#rest
+
+  16) Explain the HTTP request methods supported by REST, and when they are used.
+  17) What’s the difference between PUT and POST methods?
+  18) Explain what statelessness means in REST.
+  19) What is CRUD and how its related to HTTP methods?
+
+
+
 
 
 # J2EE - Java/J2EE Technologies (JSP, Servlets / filters / Interceptors, JNDI, JMS)
