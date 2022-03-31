@@ -155,9 +155,7 @@ You have Aadhar number and detail of complete detail of person. somebody enter A
 
   18) Explain what statelessness means in REST.
 
-  19) What is CRUD and how its related to HTTP methods?
-
-
+  19) Mention what are the HTTP methods supported by REST?
 
 
 
