@@ -626,3 +626,16 @@ This is what the syntax looks like:
  The date of this Tutorial is {{newdate | date:"MM/dd/yy"}}
 
 </div>
+
+
+# Android
+
+https://www.interviewbit.com/android-interview-questions/
+
+1. What is an activity?
+
+2. What is a service in Android?
+
+3. Differentiate Activities from Services.
+
+4. 
