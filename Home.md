@@ -639,3 +639,8 @@ https://www.interviewbit.com/android-interview-questions/
 3. Differentiate Activities from Services.
 
 4. 
+
+# Linux Commands
+
+https://www.edureka.co/blog/interview-questions/linux-interview-questions-for-beginners/
+
