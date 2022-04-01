@@ -644,3 +644,49 @@ https://www.interviewbit.com/android-interview-questions/
 
 https://www.edureka.co/blog/interview-questions/linux-interview-questions-for-beginners/
 
+
+# Big Data Architect 
+
+https://svrtechnologies.com/best-big-data-architect-interview-questions-and-answers/
+
+1. Do you have any Big Data experience? If so, please share it with us?
+
+2. Define Big Data And Explain The Five Vs of Big Data?
+
+3. How is big data analysis helpful in increasing business revenue?
+
+4. Explain Structured and Unstructured data with example.
+
+5. How would you transform unstructured data into structured data?
+
+6. How do you approach data preparation?
+
+7. How do you define good data? Do you prefer good data or good models? Why ? 
+
+8. Explain the steps to be followed to deploy a Big Data solution?
+
+9. What is Hadoop and its components?
+
+10. Why do we need Hadoop for Big Data Analytics?
+
+11. Explain some important features of Hadoop?
+
+12. What are the common input formats in Hadoop?
+
+13. Name the different commands for starting up and shutting down Hadoop Daemons?
+
+14. What are the different configuration files in Hadoop?
+
+15. What is MapReduce?
+
+16. How is NFS different from HDFS?
+
+17. Define and describe the term FSCK?
+
+# Spark
+
+https://www.interviewbit.com/spark-interview-questions/
+
+
+
+
