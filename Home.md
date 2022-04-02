@@ -343,6 +343,17 @@ Actuator is mainly used to expose operational information about the running appl
     <artifactId>spring-boot-starter-actuator</artifactId>
 </dependency>
 
+# Spring Cloud
+
+https://www.javainuse.com/spring/spring-cloud-interview-questions
+
+1.  What does one mean by Service Registration and Discovery? How is it implemented in Spring Cloud?
+
+2.  What does one mean by Load Balancing ? How is it implemented in Spring Cloud?
+
+3.  What is Hystrix? How does it implement Fault Tolerance?
+
+
 # Hibernate 
 
 https://www.interviewbit.com/hibernate-interview-questions/
