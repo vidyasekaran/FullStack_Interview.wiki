@@ -169,6 +169,20 @@ Java API for XML-Based RPC (JAX-RPC)
 
 Java Server Pages (JSP):
 
+https://www.interviewbit.com/jsp-interview-questions/
+
+1. What is JSP?
+
+2. How does JSP work?
+
+3. Tell me the lifecycle of JSP?
+
+4. What are the types of elements with Java Server Pages (JSP)?
+
+5. What are the various action tags used in JSP?
+
+6. What is the JSP Scriptlet?
+
 Java Servlets:
 
 Enterprise Java Beans (EJB):
