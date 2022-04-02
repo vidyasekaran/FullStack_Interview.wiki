@@ -72,3 +72,4 @@
 71.     Nupur Priya     30-03-2022      yes
 72.     G Sai Karthik   30-03-2022      yes
 73.     Shivam Bharti   31-03-2022      yes
+74.   Pawan kumar Rajak 02-04-2022      yes
