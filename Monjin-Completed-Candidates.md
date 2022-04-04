@@ -74,3 +74,4 @@
 73.     Shivam Bharti   31-03-2022      yes
 74.   Pawan kumar Rajak 02-04-2022      yes
 75. Jaymala Kasle       02-04-2022      yes
+76. Induri Sankaraiah   04-04-2022      yes
