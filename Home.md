@@ -133,6 +133,24 @@ You are pulling complete data from 2 tables Employee and Bank detail to process 
 
 You have Aadhar number and detail of complete detail of person. somebody enter Aadhar Then you need to display person detail which collection you use and how you process this?
 
+# JavaScript - https://www.interviewbit.com/javascript-interview-questions/
+
+1. How do you link css and javascript in a html file?
+
+2. JS is it statically typed or dynamically typed? Explain?
+
+2. You have a button in your html what you will do to add a listener to it in JS?
+
+
+# React - https://www.interviewbit.com/react-interview-questions/#what-is-jsx
+
+1. What is the virtual DOM? How does react use the virtual DOM to render the UI?
+
+2. What is JSX?
+
+3. Advantages and Limitations of using React?
+
+
 # WebServices
 
   https://www.javatpoint.com/web-services-interview-questions
