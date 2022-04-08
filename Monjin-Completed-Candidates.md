@@ -80,3 +80,4 @@
 79. RAMYA S             06-04-2022      yes
 80. Nitin Katiyar       07-04-2022      yes
 81. Vishnu              07-04-2022      yes
+82. Tarakanta Baral     08-04-2022      yes
