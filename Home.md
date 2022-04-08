@@ -139,7 +139,12 @@ You have Aadhar number and detail of complete detail of person. somebody enter A
 
 2. JS is it statically typed or dynamically typed? Explain?
 
-2. You have a button in your html what you will do to add a listener to it in JS?
+3. You have a button in your html what you will do to add a listener to it in JS?
+
+4. what is ES6?
+
+ES6 stands for ECMAScript 6. ECMAScript was created to standardize JavaScript, and ES6 is the 
+6th version of ECMAScript, it was published in 2015, and is also known as ECMAScript 2015.
 
 
 # React - https://www.interviewbit.com/react-interview-questions/#what-is-jsx
