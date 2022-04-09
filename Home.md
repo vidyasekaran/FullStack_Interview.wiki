@@ -52,7 +52,12 @@ Any concrete subclass that extends the abstract class must provide an implementa
 
 17. String immutability explain
 
-**String str="English is the most popular language in the world";**
+Scenario based question : 
+
+**String str="     English is the most @popular      language $in the world      ";**
+
+Task :  Remove blank spaces / special symbols and then print the vowels and its position in the string.
+
 
 `8. What is String Pool in Java?
 
