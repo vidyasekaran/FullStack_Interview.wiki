@@ -15,3 +15,4 @@ S.no	Name	Client	Date time	Status
 11	Ravi Prasad	TataNexarc 	12-03-2033	rejected
 12	Bhavana Dharmal	TataNexarc 	26-03-2022	seleced
 13      Krishna Kanhaia Deutsche Bank   08-04-2022      selected
+14      Ashish Gupta	Deutsche Bank   09-04-2022      rejected
