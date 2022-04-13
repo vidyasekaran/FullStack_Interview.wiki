@@ -67,6 +67,16 @@ Task :  Remove blank spaces / special symbols and then print the vowels and its 
 
 2. How do you create thread, how do you execute thread in java 8
 
+2.1 Diff b/w arraylist and linked list 
+
+2.2 diff b/w array and arraylist
+
+2.3 failfast vs fail safe 
+
+2.5 What do you understand about BlockingQueue in Java?
+
+2.6 how do u synchronise arraylist - Collections.synchronizedList() method / CopyOnWriteArrayList.
+
 3. Tell me some of the classes in collections framework
 
 4. Following are the various constituents of the collections framework:
