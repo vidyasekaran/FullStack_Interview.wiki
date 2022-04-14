@@ -4,16 +4,13 @@
 
 for(int i=0;i<10;i++)
 {
+  
   if(i>5)
-  break;
-S.o.println("Value of i"+i);
-}
-
-for(int i=0;i<10;i++)
-{
-  if(i>5)
+  
   continue;
+
 S.o.println("Value of i"+i);
+
 }
 
 2. final keyword in variable,method and class.
