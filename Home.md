@@ -748,5 +748,26 @@ https://svrtechnologies.com/best-big-data-architect-interview-questions-and-answ
 https://www.interviewbit.com/spark-interview-questions/
 
 
+# oracle
+
+https://www.besanttechnologies.com/oracle-interview-questions-and-answers
+
+1. What is a view.
+
+2. What is diff b/w views and materialised views?
+
+Views are generally used when data is to be accessed infrequently and data in table get updated on frequent basis. On other hand Materialized Views are used when data is to be accessed frequently and data in table not get updated on frequent basis.
+
+3. What is an index.
+
+4. Diff b/w unique and primary key constraints 
+
+5. Diff b/w truncate and delete
+
+6. What is joins and different types of joins
+
+7. What is a sub query? 
+
+8. What is a primary and foreign keys.
 
 
