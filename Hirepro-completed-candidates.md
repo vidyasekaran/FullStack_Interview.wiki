@@ -21,3 +21,7 @@ S.no	Name	Client	Date time	Status
 17.     Amit Range              DB      11-04-2022      selected
 18.     Kishor Jdhv             DB      11-04-2022      rejected
 19.     shamanth Ramesh         DB      13-04-2022      rejected (Test guy but i asked Dev questions)
+20.     Bhuban Bhaskar          DB      15-04-2022      selected
+21.     Naveen Balamurugan	DB      15-04-2022      rejected
+22.     Umesh Nema              DB      15-04-2022      selected
+               
