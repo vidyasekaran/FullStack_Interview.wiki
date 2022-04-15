@@ -758,6 +758,13 @@ https://www.besanttechnologies.com/oracle-interview-questions-and-answers
 
 Views are generally used when data is to be accessed infrequently and data in table get updated on frequent basis. On other hand Materialized Views are used when data is to be accessed frequently and data in table not get updated on frequent basis.
 
+7) What is bulk copy or BCP in Oracle?
+
+Bulk copy or BCP in Oracle, is used to import or export data from tables and views but it does not copy structure of same data.
+
+The main advantage of BCP is fast mechanism for coping data and you can also take the backup of data easily.
+
+
 3. What is an index.
 
 4. Diff b/w unique and primary key constraints 
