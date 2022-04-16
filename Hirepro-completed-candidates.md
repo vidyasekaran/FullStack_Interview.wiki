@@ -26,3 +26,4 @@ S.no	Name	Client	Date time	Status
 22.     Umesh Nema              DB      15-04-2022      selected
 23.     Himanshu Gusain         DB      15-04-2022      selected
 24.     Prasad Ashok Bidkar     DB      16-04-2022      rejected.
+25.     Aditya Gupta            DB      16-04-2022      selected
