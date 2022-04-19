@@ -846,4 +846,18 @@ The main advantage of BCP is fast mechanism for coping data and you can also tak
 
 8. What is a primary and foreign keys.
 
+# Maven - https://www.interviewbit.com/maven-interview-questions/
 
+ 1. How can you skip running the tests for a particular project?
+
+mvn install -DskipTests
+
+2. How does Maven work?
+
+Maven works in three steps:
+
+Reading the pom.xml file is the first step.
+
+The dependencies mentioned in pom.xml are then downloaded from the central repository into the local repository.
+
+Finally, it builds and generates a report based on the requirements, as well as handles life cycles, phases, goals, plugins, and other tasks.
