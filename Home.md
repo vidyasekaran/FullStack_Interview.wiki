@@ -203,6 +203,30 @@ You have Aadhar number and detail of complete detail of person. somebody enter A
 ES6 stands for ECMAScript 6. ECMAScript was created to standardize JavaScript, and ES6 is the 
 6th version of ECMAScript, it was published in 2015, and is also known as ECMAScript 2015.
 
+# JQuery - https://www.interviewbit.com/jquery-interview-questions/
+
+1. Is jQuery a JavaScript or JSON library file?
+
+jQuery is said to be a library of single JavaScript file which consists of DOM/CSS manipulations, event effects or animations, AJAX functions and various commonly used plugins.
+
+2. Does jQuery work for both HTML and XML documents?
+
+No
+
+3. What is the use of css() method in jQuery?
+
+The css() method is used to change style property of the selected element.
+
+4. What are events in jQuery?
+
+User actions on a webpage are called events and handling responses to those is called event handling. jQuery provides simple methods for attaching event handlers to selected elements. When an event occurs, the provided function is executed.
+
+5. What is jQuery click event?
+
+jQuery click event happens when we click on an HTML element.
+jQuery provides a method click() method that aids to trigger the click event.
+For example $(“p”).click() will trigger the click event whenever the elements with paragraph tag is clicked on a browser page.
+
 
 # React - https://www.interviewbit.com/react-interview-questions/#what-is-jsx
 
