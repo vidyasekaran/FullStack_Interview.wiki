@@ -58,6 +58,51 @@ Task :  Remove blank spaces / special symbols and then print the vowels and its 
 
 `8. What is String Pool in Java?
 
+9. “Invalid Method Declaration; Return Type Required”
+
+public class Circle
+{
+    private double radius;
+    public CircleR(double r)
+    {
+        radius = r;
+    }
+    public diameter()
+    {
+       double d = radius * 2;
+       return d;
+    }
+}
+
+10. “Variable <X> Might Not Have Been Initialized”
+
+int x;
+if (condition) {
+    x = 5;
+}
+System.out.println(x);
+
+11. “Missing Return Statement”
+
+public String[] OpenFile() throws IOException {
+
+    Map<String, Double> map = new HashMap();
+
+    FileReader fr = new FileReader("money.txt");
+    BufferedReader br = new BufferedReader(fr);
+
+
+    try{
+        while (br.ready()){
+            String str = br.readLine();
+            String[] list = str.split(" ");
+            System.out.println(list);               
+        }
+    }   catch (IOException e){
+        System.err.println("Error - IOException!");
+    }
+}
+
 # Advanced Java
 
 1. Synchronise keyword usage
