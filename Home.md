@@ -861,3 +861,34 @@ Reading the pom.xml file is the first step.
 The dependencies mentioned in pom.xml are then downloaded from the central repository into the local repository.
 
 Finally, it builds and generates a report based on the requirements, as well as handles life cycles, phases, goals, plugins, and other tasks.
+
+# Struts - https://www.javatpoint.com/struts-interview-questions
+
+1. What is MVC?
+
+2. What is interceptor?
+
+Interceptor is an object i.e. invoked at preprocessing and postprocessing of a request. It is pluggable.
+
+3. 8) What is ActionContext?
+
+ActionContext is a container in which action is executed. It is unique per thread. More details...
+
+
+# Redis - https://www.javatpoint.com/redis-interview-questions-and-answers
+
+1. How is Redis different from other databases?
+
+Redis is a NoSQL, Opensource, in-memory data-structure store. It follows the principle of key-value store.
+
+2. How to interect with Redis?
+
+After the installation of the server you can run the Redis Client provided by redis installation or you can open the command prompt and use the following command:
+
+redis-cli  
+
+3. Explain the Replication Features of Redis?
+
+Replication is important in order to archive high level of availability in big data systems. The data needs to be replicated at n number of places. This follows the master-slave approach where the master copy is maintained by master-slave and replicated to n other nodes.
+
+
