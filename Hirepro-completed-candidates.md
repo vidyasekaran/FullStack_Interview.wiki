@@ -30,3 +30,5 @@ S.no	Name	Client	Date time	Status
 26.     Pundalik Kumbhar	DB      20-04-2022      selected
 27.     Rahul Nimbalkar         DB      20-04-2022      rejected
 28.     Vikas D Hogale          DB      20-04-2022      selected
+29.     Shailesh Shinde         DB      20-04-2022      selected
+30.     Md Shadab Razi          DB      20-04-2022      rejected
