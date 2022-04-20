@@ -29,3 +29,4 @@ S.no	Name	Client	Date time	Status
 25.     Aditya Gupta            DB      16-04-2022      selected
 26.     Pundalik Kumbhar	DB      20-04-2022      selected
 27.     Rahul Nimbalkar         DB      20-04-2022      rejected
+28.     Vikas D Hogale          DB      20-04-2022      selected
