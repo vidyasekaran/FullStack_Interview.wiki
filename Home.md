@@ -864,6 +864,8 @@ Finally, it builds and generates a report based on the requirements, as well as 
 
 # Struts - https://www.javatpoint.com/struts-interview-questions
 
+Good - https://www.softwaretestinghelp.com/struts-interview-questions/ 
+
 1. What is MVC?
 
 2. What is interceptor?
