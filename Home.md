@@ -862,19 +862,7 @@ The dependencies mentioned in pom.xml are then downloaded from the central repos
 
 Finally, it builds and generates a report based on the requirements, as well as handles life cycles, phases, goals, plugins, and other tasks.
 
-# Struts - https://www.javatpoint.com/struts-interview-questions
-
-Good - https://www.softwaretestinghelp.com/struts-interview-questions/ 
-
-1. What is MVC?
-
-2. What is interceptor?
-
-Interceptor is an object i.e. invoked at preprocessing and postprocessing of a request. It is pluggable.
-
-3. 8) What is ActionContext?
-
-ActionContext is a container in which action is executed. It is unique per thread. More details...
+# Struts - https://www.softwaretestinghelp.com/struts-interview-questions/ 
 
 
 # Redis - https://www.javatpoint.com/redis-interview-questions-and-answers
