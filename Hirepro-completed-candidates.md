@@ -34,3 +34,5 @@ S.no	Name	Client	Date time	Status
 30.     Md Shadab Razi          DB      20-04-2022      rejected
 31.     Rahil Zafar             DB      21-04-2022      rejected
 32.     Ravina Thakre           DB      21-04-2022      selected
+33.     Ashish Y Waghmare       DB      21-04-2022      selected
+34.     Amitesh Kumar	        DB      21-04-2022      rejected
