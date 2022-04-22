@@ -36,3 +36,6 @@ S.no	Name	Client	Date time	Status
 32.     Ravina Thakre           DB      21-04-2022      selected
 33.     Ashish Y Waghmare       DB      21-04-2022      selected
 34.     Amitesh Kumar	        DB      21-04-2022      rejected
+35.    Kuleshwar Patel          DB      22-04-2022      rejected
+36.    Vikash Kumar             DB      22-04-2022      selected
+35.   Vishal Dilip Salvi        DB      22-04-2022      selected
