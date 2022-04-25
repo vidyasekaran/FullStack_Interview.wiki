@@ -44,4 +44,5 @@ S.no	Name	Client	Date time	Status
 38.    Amiya Kumar Pradhan      DB      23-04-2022      rejected
 39.    Sandeep Maheshwari       DB      24-04-2022      selected
 40.    Neha Laxman Kamble       DB      23-04-2022      rejected
-
+41.    Siva Sudheendra Maseedu  Db.     25-04.          Selected
+42.    Amol Deshmukh            Db.     25-04.          Rejected
