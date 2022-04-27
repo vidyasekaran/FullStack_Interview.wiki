@@ -51,3 +51,4 @@ S.no	Name	Client	Date time	Status
 45.    Sandhya Jain             DB      26-04           rejected
 46.    Sanjay Kumar Kundu       DB      26-04           selected
 47.    John Saida Shaik         DB      26-04           Selected
+48.    Shubhangi Mahadev Rade   DB      27-04           Selected
