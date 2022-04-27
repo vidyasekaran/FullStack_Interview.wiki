@@ -53,3 +53,4 @@ S.no	Name	Client	Date time	Status
 47.    John Saida Shaik         DB      26-04           Selected
 48.    Shubhangi Mahadev Rade   DB      27-04           Selected
 49.    Chetan Anil Durafe       DB      27-04           rejected
+50.   Ramanpreet Kaur           DB      27-04           Selected
