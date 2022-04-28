@@ -59,4 +59,4 @@ S.no	Name	Client	Date time	Status
 53.   Harshavardhan Pawar       DB      28-04           Rejected
 54.   Vishal Sillu	        DB      28-04           Rejected
 55.   Anuj Kumar Sharma         DB      28-04           Selected
-![image](https://user-images.githubusercontent.com/10049425/165738175-5a04bf0a-ccb0-4a79-9c38-c9e3f2c213b1.png)
+56.   VINAY B S	                DB      28-04           Selected
