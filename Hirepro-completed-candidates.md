@@ -57,4 +57,4 @@ S.no	Name	Client	Date time	Status
 51.    Amarnath Reddy.S         DB      27-04           Selected
 52.    Jitesh Kumar             DB      27-04           Rejected
 53.   Harshavardhan Pawar       DB      28-04           Rejected
-54.   Vishal Sillu	        DB      27-04           Rejected
+54.   Vishal Sillu	        DB      28-04           Rejected
