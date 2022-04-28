@@ -55,4 +55,5 @@ S.no	Name	Client	Date time	Status
 49.    Chetan Anil Durafe       DB      27-04           rejected
 50.   Ramanpreet Kaur           DB      27-04           Selected
 51.    Amarnath Reddy.S         DB      27-04           Selected
-52.    Jitesh Kumar             DB      27-04     Rejected
+52.    Jitesh Kumar             DB      27-04           Rejected
+53.   Harshavardhan Pawar       DB      28-04           Selected
