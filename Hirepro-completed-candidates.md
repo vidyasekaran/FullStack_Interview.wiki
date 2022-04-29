@@ -62,3 +62,4 @@ S.no	Name	Client	Date time	Status
 56.   VINAY B S	                DB      28-04           Selected
 57.   Anil Soni                 DB      29-04           Rejected
 58.   Subhash Kewat             DB      29-04           Selected
+59.   Natraj Chigarambatla      DB 
