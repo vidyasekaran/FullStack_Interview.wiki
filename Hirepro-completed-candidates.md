@@ -65,3 +65,4 @@ S.no	Name	Client	Date time	Status
 58.   Subhash Kewat             DB      29-04           Selected
 59.   Natraj Chigarambatla      DB      29-04           Rejected
 60.   Shashi Kala               DB      29-04           Rejected
+61.   Ajit Kumar Singh          DB      29-04           Selected
