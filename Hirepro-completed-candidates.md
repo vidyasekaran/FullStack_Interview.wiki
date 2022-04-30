@@ -71,3 +71,4 @@ S.no	Name	Client	Date time	Status
 64.   Vaishali Narayan Chopade  DB      30-04           Rejected
 65.   Garima Kushwaha           DB      30-04           Rejected
 66.   Akilesh Shekar            DB      30-04           Rejected
+67.   Girish roa                DB      30-04           Rejected
