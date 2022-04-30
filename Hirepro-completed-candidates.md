@@ -67,3 +67,4 @@ S.no	Name	Client	Date time	Status
 60.   Shashi Kala               DB      29-04           Rejected
 61.   Ajit Kumar Singh          DB      29-04           Selected
 62.   Ashish Shankar Bandi      DB      29-04           Selected
+63.   Umesh Haral               DB      30-04           Selected
