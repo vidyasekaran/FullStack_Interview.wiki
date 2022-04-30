@@ -68,3 +68,6 @@ S.no	Name	Client	Date time	Status
 61.   Ajit Kumar Singh          DB      29-04           Selected
 62.   Ashish Shankar Bandi      DB      29-04           Selected
 63.   Umesh Haral               DB      30-04           Selected
+64.   Vaishali Narayan Chopade  DB      30-04           Rejected
+
+![image](https://user-images.githubusercontent.com/10049425/166091571-fc483ffa-c8ce-47a2-9f73-ba51dde3512e.png)
