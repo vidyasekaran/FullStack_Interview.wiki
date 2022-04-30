@@ -73,3 +73,4 @@ S.no	Name	Client	Date time	Status
 66.   Akilesh Shekar            DB      30-04           Rejected
 67.   Girish roa                DB      30-04           Rejected
 68.   Tapajyoti Giri            DB      30-04           Selected 
+69.   Ashish Namdeo             DB      30-04           Selected
