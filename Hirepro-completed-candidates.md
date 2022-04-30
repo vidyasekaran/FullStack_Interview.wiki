@@ -70,3 +70,4 @@ S.no	Name	Client	Date time	Status
 63.   Umesh Haral               DB      30-04           Selected
 64.   Vaishali Narayan Chopade  DB      30-04           Rejected
 65.   Garima Kushwaha           DB      30-04           Rejected
+66.   Akilesh Shekar            DB      30-04           Rejected
