@@ -81,3 +81,4 @@ S.no	Name	Client	Date time	Status
 74.   Nikhil Kuhite             DB      03-05           Selected
 75.   Ketan Kulkarni            DB      03-05           Selected
 76.   Akhilesh Chousara         DB      03-05           Rejected
+77.   Piyush Vijay Bande        DB      03-05           Selected
