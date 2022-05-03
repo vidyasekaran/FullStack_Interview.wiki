@@ -75,3 +75,5 @@ S.no	Name	Client	Date time	Status
 68.   Tapajyoti Giri            DB      30-04           Selected 
 69.   Ashish Namdeo             DB      30-04           Selected
 70.   Dipali Soni               DB      03-05           Rejected
+71.   Sunil Pahurkar            DB      03-05           Rejected
+72.   Nishant Shekhar Vyas      DB      03-05           Selected
