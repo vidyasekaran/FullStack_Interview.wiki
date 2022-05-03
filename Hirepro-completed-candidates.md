@@ -74,3 +74,4 @@ S.no	Name	Client	Date time	Status
 67.   Girish roa                DB      30-04           Rejected
 68.   Tapajyoti Giri            DB      30-04           Selected 
 69.   Ashish Namdeo             DB      30-04           Selected
+70.   Dipali Soni               DB      03-05           Rejected
