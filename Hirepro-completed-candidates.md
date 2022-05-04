@@ -82,3 +82,5 @@ S.no	Name	Client	Date time	Status
 75.   Ketan Kulkarni            DB      03-05           Selected
 76.   Akhilesh Chousara         DB      03-05           Rejected
 77.   Piyush Vijay Bande        DB      03-05           Selected
+78.   Tejas Naik                DB      04-05           Rejected
+79.   Payal Ratnawat            DB      04-05           Selected
