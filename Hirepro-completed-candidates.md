@@ -15,7 +15,7 @@ S.no	Name	Client	Date time	Status
 11	Ravi Prasad	TataNexarc 	12-03-2033	rejected
 12	Bhavana Dharmal	TataNexarc 	26-03-2022	seleced
 13      Krishna Kanhaia Deutsche Bank   08-04-2022      selected
-14      Ashish Gupta	Deutsche Bank   09-04-2022      rejected
+14      Ashish Gupta	Deutsche Bank   09-04-2022      rejected   (count - 64)
 15      Shashi Kala     Deutsche Bank   09-04-2022      rejected
 15.     Vikram M Khaire Deutsche Bank   09-04-2022      selected
 16.     Sameer Shirish Zunjar   DB      11-04-2022      selected
