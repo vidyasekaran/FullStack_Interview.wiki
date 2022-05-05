@@ -91,3 +91,4 @@ S.no	Name	Client	Date time	Status
 84.   Saurabh                   DB      05-05           Rejected 
 85.   Nitesh Anerao             DB      05-05           Selected 
 86.   Komal Singh               DB      05-05           Selected 
+87.   POOJA                     dropped after 10 mins ...
