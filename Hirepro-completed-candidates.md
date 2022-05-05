@@ -1,19 +1,36 @@
 S.no	Name	Client	Date time	Status
-1	Rabindra Kumar Verma.	TataNexarc 	Sat Feb 12, 2022 10am – 10:45am (IST)	Rejected
-2	Ganesh MM	TataNexarc 	10:45AM Saturday, 12 February 2022	Rejected
-3	Savita B Shivanaikar.	TataNexarc 	Sat Feb 12, 2022 11:30am – 12:15pm (IST)	Rejected
+
+1	Sachin	  7738692781  	sachinicon1@gmail.com	                        29th Jan, Saturday	4.30 PM
+2	Anshul Goel	7011354093	kapilgoyal9875@gmail.com	        29th Jan, Saturday	12:45 PM
+3	Saroja Beedam	7569448762	sarojabeedam34@gmail.com	        29th Jan, Saturday	1:30 PM
+4	Vamsikrishna Thotaprolu	9962680216	vamsi87.thota@gmail.com	        29th Jan, Saturday	2:15 PM
+5	Satyaki Mandal	8918018660 / 8768527552	Satyakimandal.09@gmail.com	29th Jan, Saturday	3:00 PM
+6	Prabhir 	91 96201 29156§ prabir.bhowmick2021@gmail.com           29th Jan, saturday	5.30 PM
+7       Sachin Shendge                                                          1-Feb-22	
+8       PRABIR BHOWMICK                                                         1-Feb-22	
+9       Mohammed Rahamathulla                                                   2-Feb-22
+10      nitin semwal                                                            2-Feb-22  
+11      Chandan Kumar                                                           3-Feb-22
+12      Habibur Rahaman Dalal.                                                  3-Feb-22 
+13      PAWAN GUPTA                                                             4-Feb-22
+14	Rabindra Kumar Verma.	TataNexarc 	Sat Feb 12, 2022 10am – 10:45am (IST)	Rejected
+15	Ganesh MM	TataNexarc 	10:45AM Saturday, 12 February 2022	Rejected
+16	Savita B Shivanaikar.	TataNexarc 	Sat Feb 12, 2022 11:30am – 12:15pm (IST)	Rejected
 				
-4	Mukesh Thakare	TataNexarc 	Sat Feb 12, 2022 1:45pm – 2:30pm (IST)	Selected
-5	SAURAB S SAHUKAR	TataNexarc 	Sat Feb 12, 2022 2:30pm – 3:15pm (IST	Rejected
-6	Vishal Kumar Biswakarma	TataNexarc 	Sat Feb 12, 2022 4pm – 4:45pm (IST)	Selected
+17	Mukesh Thakare	TataNexarc 	Sat Feb 12, 2022 1:45pm – 2:30pm (IST)	Selected
+18	SAURAB S SAHUKAR	TataNexarc 	Sat Feb 12, 2022 2:30pm – 3:15pm (IST	Rejected
+19	Vishal Kumar Biswakarma	TataNexarc 	Sat Feb 12, 2022 4pm – 4:45pm (IST)	Selected
 				
-7	Mrunali Potkar	TataNexarc 	19th Feb,2022/ Saturday 1215	Rejected
-8	Vicky Vanshiv	TataNexarc 	19th Feb,2022/ Saturday	Rejected
-9	Debasis Nayak	TataNexarc 	19th Feb,2022/ Saturday 3.30 - 4.15	Rejected
+20	Mrunali Potkar	TataNexarc 	19th Feb,2022/ Saturday 1215	Rejected
+21	Vicky Vanshiv	TataNexarc 	19th Feb,2022/ Saturday	Rejected
+22	Debasis Nayak	TataNexarc 	19th Feb,2022/ Saturday 3.30 - 4.15	Rejected
 				
-10	Swayamprabha Shirsath	TataNexarc 	05-03-2022	selected
-11	Ravi Prasad	TataNexarc 	12-03-2033	rejected
-12	Bhavana Dharmal	TataNexarc 	26-03-2022	seleced
+23	Swayamprabha Shirsath	TataNexarc 	05-03-2022	selected
+24	Ravi Prasad	TataNexarc 	12-03-2033	rejected
+25	Bhavana Dharmal	TataNexarc 	26-03-2022	seleced
+
+--------------------------------------------------------------------------------------------
+
 13      Krishna Kanhaia         DB      08-04-2022      selected
 14      Ashish Gupta	        DB      09-04-2022      rejected   
 15      Shashi Kala             DB      09-04-2022      rejected
