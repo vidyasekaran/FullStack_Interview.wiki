@@ -9,24 +9,20 @@ S.no	Name	Client	Date time	Status
 7       Mohammed Rahamathulla                CGIL                               2-Feb-22  
 8       nitin semwal                         CGIL                               2-Feb-22  
 9       Chandan Kumar                        CGIL                               3-Feb-22
-10      Habibur Rahaman Dalal.                CGIL                              3-Feb-22 
+10      Habibur Rahaman Dalal.               CGIL                              3-Feb-22 
 11      PAWAN GUPTA                          CGIL                               4-Feb-22
 12	Rabindra Kumar Verma.	TataNexarc 	Sat Feb 12, 2022 10am – 10:45am (IST)	Rejected
 13	Ganesh MM	TataNexarc 	10:45AM Saturday, 12 February 2022	Rejected
-14	Savita B Shivanaikar.	TataNexarc 	Sat Feb 12, 2022 11:30am – 12:15pm (IST)	Rejected
-				
+14	Savita B Shivanaikar.	TataNexarc 	Sat Feb 12, 2022 11:30am – 12:15pm (IST)	Rejected				
 15	Mukesh Thakare	TataNexarc 	Sat Feb 12, 2022 1:45pm – 2:30pm (IST)	Selected
 16	SAURAB S SAHUKAR	TataNexarc 	Sat Feb 12, 2022 2:30pm – 3:15pm (IST	Rejected
 17	Vishal Kumar Biswakarma	TataNexarc 	Sat Feb 12, 2022 4pm – 4:45pm (IST)	Selected
-				
 18	Mrunali Potkar	TataNexarc 	19th Feb,2022/ Saturday 1215	Rejected
 19	Vicky Vanshiv	TataNexarc 	19th Feb,2022/ Saturday	Rejected
 20	Debasis Nayak	TataNexarc 	19th Feb,2022/ Saturday 3.30 - 4.15	Rejected
-				
 21	Swayamprabha Shirsath	TataNexarc 	05-03-2022	selected
 22	Ravi Prasad	TataNexarc 	12-03-2033	rejected
 23	Bhavana Dharmal	TataNexarc 	26-03-2022	seleced
-
 --------------------------------------------------------------------------------------------
 
 13      Krishna Kanhaia         DB      08-04-2022      selected
