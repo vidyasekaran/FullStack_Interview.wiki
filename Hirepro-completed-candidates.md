@@ -26,9 +26,9 @@ S.no	Name	Client	Date time	Status
 --------------------------------------------------------------------------------------------
 
 13      Krishna Kanhaia         DB      08-04-2022      selected
-14      Ashish Gupta	        DB      09-04-2022      rejected   
+14      Ashish Gupta	        DB      09-04-2022      rejected    Paid 
 15      Shashi Kala             DB      09-04-2022      rejected
-15.     Vikram M Khaire         DB      09-04-2022      selected
+15.     Vikram M Khaire         DB      09-04-2022      selected    Paid
 16.     Sameer Shirish Zunjar   DB      11-04-2022      selected
 17.     Amit Range              DB      11-04-2022      selected
 18.     Kishor Jdhv             DB      11-04-2022      rejected
