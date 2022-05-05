@@ -1,5 +1,7 @@
 S.no	Name	Client	Date time	Status
 
+Prior to DB i completed interview for 23 candidates however i received 12400 instead of 16560
+
 1	Sachin	  7738692781  	sachinicon1@gmail.com	                        29th Jan, Saturday	4.30 PM
 2	Anshul Goel	7011354093	kapilgoyal9875@gmail.com	        29th Jan, Saturday	12:45 PM
 3	Saroja Beedam	7569448762	sarojabeedam34@gmail.com	        29th Jan, Saturday	1:30 PM
