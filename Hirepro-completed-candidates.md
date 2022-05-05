@@ -88,3 +88,4 @@ S.no	Name	Client	Date time	Status
 81.   Pankaj Jha                DB      04-05           Rejected
 82.   Saurabh Solepatil         DB      04-05           Rejected (count - 73)
 83.   Narendragillalu           DB      05-05           Selected 
+84.   Saurabh                   DB      05-05           Rejected 
