@@ -107,3 +107,4 @@ Prior to DB i completed interview for 23 candidates however i received 12400 ins
 87.   POOJA                     dropped after 10 mins ...
 88.   Aakansha Milind Somvanshi DB      05-05           Rejected 
 89.   Deepali Nimje             DB      06-05           Rejected
+90.   Swapnil Kharche           DB      06-05           Selected
