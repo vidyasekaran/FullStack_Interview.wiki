@@ -94,7 +94,7 @@ Prior to DB i completed interview for 23 candidates however i received 12400 ins
 74.   Nikhil Kuhite             DB      03-05           Selected
 75.   Ketan Kulkarni            DB      03-05           Selected
 76.   Akhilesh Chousara         DB      03-05           Rejected
-77.   Piyush Vijay Bande        DB      03-05           Selected  (Filled but unable to resubmit).
+77.   Piyush Vijay Bande        DB      03-05           Selected  
 78.   Tejas Naik                DB      04-05           Rejected
 79.   Payal Ratnawat            DB      04-05           Selected
 80.   Rushabh Mahant            DB      04-05           Rejected
