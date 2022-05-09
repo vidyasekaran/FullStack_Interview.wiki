@@ -111,3 +111,4 @@ Prior to DB i completed interview for 23 candidates however i received 12400 ins
 91.   Nikita Mehrotra           DB      06-05           Rejected 
 92.   Swapnil Bhuprasad         DB      09-05           Rejected 
 93.   Rutuja Pande              DB      09-05           Selected 
+94. Mubashshira Noormohammed    DB      09-05           Rejected 
