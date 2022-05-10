@@ -115,3 +115,5 @@ Prior to DB i completed interview for 23 candidates however i received 12400 ins
 95. Pramodpowar                 DB      10-05           Selected 
 96. Ajay Yemul                  DB      10-05           Rejected 
 97. Diksha Anil Mate	        DB      10-05           Rejected 
+98.  Pravin Bhosale             DB      10-05           Selected 
+99.  Kundan Thakur              DB      10-05           Rejected 
