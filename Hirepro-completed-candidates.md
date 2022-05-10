@@ -113,5 +113,5 @@ Prior to DB i completed interview for 23 candidates however i received 12400 ins
 93.   Rutuja Pande              DB      09-05           Selected 
 94.  Mubashshira Noormohammed    DB      09-05           Rejected 
 95. Pramodpowar                 DB      10-05           Selected 
-96. Ajay Yemul                  DB      10-05           Selected 
+96. Ajay Yemul                  DB      10-05           Rejected 
 97. Diksha Anil Mate	        DB      10-05           Rejected 
