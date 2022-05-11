@@ -118,3 +118,4 @@ Prior to DB i completed interview for 23 candidates however i received 12400 ins
 89.  Pravin Bhosale             DB      10-05           Selected 
 90.  Kundan Thakur              DB      10-05           Rejected 
 91. Shravani Kalyankar         DB      10-05           Rejected 
+92. Satish Sanap               DB      11-05           Rejected 
