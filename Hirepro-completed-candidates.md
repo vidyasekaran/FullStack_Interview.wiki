@@ -123,3 +123,4 @@ Prior to DB i completed interview for 23 candidates however i received 12400 ins
 94. Kajal Bhaghwan Gaikawad    DB      11-05           Rejected 
 95. Akshay Morkhandikar        DB      12-05           Selected
 96. Abhishek Patil             DB      12-05           Rejected 
+97. Sujit Rajendra Shelar      DB      12-05           Selected
