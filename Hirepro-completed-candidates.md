@@ -125,3 +125,5 @@ Prior to DB i completed interview for 23 candidates however i received 12400 ins
 96. Abhishek Patil             DB      12-05           Rejected 
 97. Sujit Rajendra Shelar      DB      12-05           Selected
 98. Dhiraj Ramesh Khade        DB      12-05           Selected (coding not done but selecting)
+99. Subham Ray                 DB      12-05           Selected
+100. 
