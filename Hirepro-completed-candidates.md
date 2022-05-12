@@ -121,3 +121,4 @@ Prior to DB i completed interview for 23 candidates however i received 12400 ins
 92. Satish Sanap               DB      11-05           Rejected 
 93. Bhagyashri Suresh Bende    DB      11-05           Rejected 
 94. Kajal Bhaghwan Gaikawad    DB      11-05           Rejected 
+95. Akshay Morkhandikar        DB      12-05           Selected
