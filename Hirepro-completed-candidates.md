@@ -128,3 +128,4 @@ Prior to DB i completed interview for 23 candidates however i received 12400 ins
 99. Subham Ray                 DB      12-05           Rejected
 100. Amit Gaikwad              DB      12-05           Selected
 101. Ashutosh Kushwaha         DB      13-05           Selected
+102. Digvijay Pratap Singh     DB      13-05           Rejected
