@@ -45,7 +45,7 @@ Prior to DB i completed interview for 23 candidates however i received 12400 ins
 16.     Rahul Nimbalkar         DB      20-04-2022      rejected
 17.     Vikas D Hogale          DB      20-04-2022      selected
 18.     Shailesh Shinde         DB      20-04-2022      selected
-19.     Md Shadab Razi          DB      20-04-2022      rejected
+19.     Md Shadab Razi          DB      20-04-2022      rejected - 1 missing
 20.     Rahil Zafar             DB      21-04-2022      rejected
 21     Ravina Thakre           DB      21-04-2022      selected
 22.     Ashish Y Waghmare       DB      21-04-2022      selected
@@ -56,7 +56,7 @@ Prior to DB i completed interview for 23 candidates however i received 12400 ins
 27.    Chetan Pawar             DB      22-04-2022      selected
 28.    Sanjoy Paul              DB      22-04-2022      selected
 28.    Amiya Kumar Pradhan      DB      23-04-2022      rejected
-30.    Sandeep Maheshwari       DB      24-04-2022      selected
+30.    Sandeep Maheshwari       DB      23-04-2022      selected
 31.    Neha Laxman Kamble       DB      23-04-2022      rejected
 32.    Siva Sudheendra Maseedu  Db.     25-04.          Selected
 33.    Amol Deshmukh            Db.     25-04.          Rejected
