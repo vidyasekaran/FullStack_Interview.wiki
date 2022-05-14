@@ -134,3 +134,4 @@ Prior to DB i completed interview for 23 candidates however i received 12400 ins
 # Volkswagen
 
 1. Abdul Jabbar          V    14-05           Selected
+2. Richa Sharma          V    14-05           Selected
