@@ -137,3 +137,4 @@ Prior to DB i completed interview for 23 candidates however i received 12400 ins
 2. Richa Sharma          V    14-05           Selected
 3. Dikesh                V    14-05           Selected
 4. SUBHAKANKHI           V    14-05           REJECTED
+5. Ketan Vaidya.         V    14-05           Selected
