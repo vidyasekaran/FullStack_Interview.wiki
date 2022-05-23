@@ -132,7 +132,7 @@ Prior to DB i completed interview for 23 candidates however i received 12400 ins
 103. Syed Ghouse Habib         DB      13-05           Selected
 104. Jay Dipak Bhai Raval      DB      23-05           Rejected
 105. Gaurav Upadhyay           DB      23-05           Selected
-
+106. Abhishek                  DB      23-05           Selected
 # Volkswagen
 
 1. Abdul Jabbar          V    14-05           Selected
