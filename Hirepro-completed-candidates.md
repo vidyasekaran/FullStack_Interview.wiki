@@ -134,6 +134,7 @@ Prior to DB i completed interview for 23 candidates however i received 12400 ins
 105. Gaurav Upadhyay           DB      23-05           Selected
 106. Abhishek                  DB      23-05           Selected
 107. Priti Chaulkar            DB      23-05           Rejected
+108. Bhupendra Vishwakarma     DB      24-05           Rejected
 
 # Volkswagen
 
