@@ -138,6 +138,7 @@ Prior to DB i completed interview for 23 candidates however i received 12400 ins
 109. Nishat Anjum              DB      24-05           Selected
 110. Hunny Sikka               DB      24-05           Selected
 111. Ritesh Kaushik            DB      25-05           Selected
+112. Gaurav Verma              DB      25-05           Rejected
 
 # Volkswagen
 
