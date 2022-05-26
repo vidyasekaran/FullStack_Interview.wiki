@@ -140,6 +140,7 @@ Prior to DB i completed interview for 23 candidates however i received 12400 ins
 111. Ritesh Kaushik            DB      25-05           Selected
 112. Gaurav Verma              DB      25-05           Rejected
 113. Dnyaneshwar Kamthe        DB      25-05           Rejected
+114. Sujeet Kumar              DB      26-05           Selected
 
 # Volkswagen
 
