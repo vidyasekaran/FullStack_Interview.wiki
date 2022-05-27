@@ -27,66 +27,69 @@ Prior to DB i completed interview for 23 candidates however i received 12400 ins
 23	Bhavana Dharmal	TataNexarc 	26-03-2022	seleced
 --------------------------------------------------------------------------------------------
 
-1      Krishna Kanhaia         DB      08-04-2022      selected
-2      Ashish Gupta	        DB      09-04-2022      rejected    Paid 
-3      Shashi Kala             DB      09-04-2022      rejected
-4     Vikram M Khaire         DB      09-04-2022      selected    Paid
-5.     Sameer Shirish Zunjar   DB      11-04-2022      selected
-6     Amit Range              DB      11-04-2022      selected
-7     Kishor Jdhv             DB      11-04-2022      rejected
-8     shamanth Ramesh         DB      13-04-2022      rejected (Test guy but i asked Dev questions)
-9     Bhuban Bhaskar          DB      15-04-2022      selected
-10.     Naveen Balamurugan	DB      15-04-2022      rejected
-11.     Umesh Nema              DB      15-04-2022      selected
-12.     Himanshu Gusain         DB      15-04-2022      selected
-13.     Prasad Ashok Bidkar     DB      16-04-2022      rejected.
-14.     Aditya Gupta            DB      16-04-2022      selected
-15.     Pundalik Kumbhar	DB      20-04-2022      selected
-16.     Rahul Nimbalkar         DB      20-04-2022      rejected
-17.     Vikas D Hogale          DB      20-04-2022      selected
-18.     Shailesh Shinde         DB      20-04-2022      selected
+Paid for 56 people for april month - 2 candidates not paid - ( 1 Krishna Kanhaia  & 19  Md Shadab Razi) 
+-----------------------------------------------------------------------------------------------
+
+1       Krishna Kanhaia         DB      08-04-2022      selected   not paid  
+2       Ashish Gupta	        DB      09-04-2022      rejected    Paid (before 26-05)
+3       Shashi Kala             DB      09-04-2022      rejected  (paid on 26-05)
+4       Vikram M Khaire         DB      09-04-2022      selected    Paid  (before 26-05)
+5.      Sameer Shirish Zunjar   DB      11-04-2022      selected  (paid on 26-05)
+6       Amit Range              DB      11-04-2022      selected  (paid on 26-05)
+7       Kishor Jdhv             DB      11-04-2022      rejected  (paid on 26-05)
+8       shamanth Ramesh         DB      13-04-2022      rejected (Test guy but i asked Dev questions) (paid on 26-05)
+9       Bhuban Bhaskar          DB      15-04-2022      selected  (paid on 26-05)
+10.     Naveen Balamurugan	DB      15-04-2022      rejected  (paid on 26-05)
+11.     Umesh Nema              DB      15-04-2022      selected  (paid on 26-05)
+12.     Himanshu Gusain         DB      15-04-2022      selected  (paid on 26-05)
+13.     Prasad Ashok Bidkar     DB      16-04-2022      rejected. (paid on 26-05)
+14.     Aditya Gupta            DB      16-04-2022      selected  (paid on 26-05)
+15.     Pundalik Kumbhar	DB      20-04-2022      selected  (paid on 26-05)
+16.     Rahul Nimbalkar         DB      20-04-2022      rejected  (paid on 26-05)
+17.     Vikas D Hogale          DB      20-04-2022      selected  (paid on 26-05)
+18.     Shailesh Shinde         DB      20-04-2022      selected  (paid on 26-05)
 19.     Md Shadab Razi          DB      20-04-2022      rejected - 1 missing
-20.     Rahil Zafar             DB      21-04-2022      rejected
-21     Ravina Thakre           DB      21-04-2022      selected
-22.     Ashish Y Waghmare       DB      21-04-2022      selected
-23.     Amitesh Kumar	        DB      21-04-2022      rejected
-24.    Kuleshwar Patel          DB      22-04-2022      rejected
-25.    Vikash Kumar             DB      22-04-2022      selected
-26.    Vishal Dilip Salvi       DB      22-04-2022      selected
-27.    Chetan Pawar             DB      22-04-2022      selected
-28.    Sanjoy Paul              DB      22-04-2022      selected
-28.    Amiya Kumar Pradhan      DB      23-04-2022      rejected
-30.    Sandeep Maheshwari       DB      23-04-2022      selected
-31.    Neha Laxman Kamble       DB      23-04-2022      rejected
-32.    Siva Sudheendra Maseedu  Db.     25-04.          Selected
-33.    Amol Deshmukh            Db.     25-04.          Rejected
-34.    Dhiren Solnki            DB      26-04           Selected
-35.    Suresh kumar	        DB      26-04           rejected
-36.    Sandhya Jain             DB      26-04           rejected
-37.    Sanjay Kumar Kundu       DB      26-04           selected
-38.    John Saida Shaik         DB      26-04           Selected
-39.    Shubhangi Mahadev Rade   DB      27-04           Selected
-40.    Chetan Anil Durafe       DB      27-04           rejected
-41.   Ramanpreet Kaur           DB      27-04           Selected
-42.    Amarnath Reddy.S         DB      27-04           Selected
-43.    Jitesh Kumar             DB      27-04           Rejected
-44.   Harshavardhan Pawar       DB      28-04           Rejected
-45.   Vishal Sillu	        DB      28-04           Rejected
-46.   Anuj Kumar Sharma         DB      28-04           Selected
-47.   VINAY B S	                DB      28-04           Selected
-48.   Anil Soni                 DB      29-04           Rejected
-49.   Subhash Kewat             DB      29-04           Selected
-50.   Natraj Chigarambatla      DB      29-04           Rejected
-51.   Shashi Kala               DB      29-04           Rejected
-52.   Ajit Kumar Singh          DB      29-04           Selected
-53.   Ashish Shankar Bandi      DB      29-04           Selected
-54.   Umesh Haral               DB      30-04           Selected
-55.   Vaishali Narayan Chopade  DB      30-04           Rejected
-56.   Garima Kushwaha           DB      30-04           Rejected
-57.   Akilesh Shekar            DB      30-04           Rejected
-58.   Girish roa                DB      30-04           Rejected
-59.   Tapajyoti Giri            DB      30-04           Selected 
-60.   Ashish Namdeo             DB      30-04           Selected
+20.     Rahil Zafar             DB      21-04-2022      rejected  (paid on 26-05)
+21     Ravina Thakre            DB      21-04-2022      selected  (paid on 26-05)
+22.     Ashish Y Waghmare       DB      21-04-2022      selected  (paid on 26-05)
+23.     Amitesh Kumar	        DB      21-04-2022      rejected  (paid on 26-05)
+24.    Kuleshwar Patel          DB      22-04-2022      rejected  (paid on 26-05)
+25.    Vikash Kumar             DB      22-04-2022      selected  (paid on 26-05)
+26.    Vishal Dilip Salvi       DB      22-04-2022      selected  (paid on 26-05)
+27.    Chetan Pawar             DB      22-04-2022      selected  (paid on 26-05)
+28.    Sanjoy Paul              DB      22-04-2022      selected  (paid on 26-05)
+28.    Amiya Kumar Pradhan      DB      23-04-2022      rejected  (paid on 26-05)
+30.    Sandeep Maheshwari       DB      23-04-2022      selected  (paid on 26-05)
+31.    Neha Laxman Kamble       DB      23-04-2022      rejected  (paid on 26-05)
+32.    Siva Sudheendra Maseedu  Db.     25-04.          Selected  (paid on 26-05)
+33.    Amol Deshmukh            Db.     25-04.          Rejected  (paid on 26-05)
+34.    Dhiren Solnki            DB      26-04           Selected  (paid on 26-05)
+35.    Suresh kumar	        DB      26-04           rejected  (paid on 26-05)
+36.    Sandhya Jain             DB      26-04           rejected  (paid on 26-05)
+37.    Sanjay Kumar Kundu       DB      26-04           selected  (paid on 26-05)
+38.    John Saida Shaik         DB      26-04           Selected  (paid on 26-05)
+39.    Shubhangi Mahadev Rade   DB      27-04           Selected  (paid on 26-05)
+40.    Chetan Anil Durafe       DB      27-04           rejected  (paid on 26-05)
+41.   Ramanpreet Kaur           DB      27-04           Selected  (paid on 26-05)
+42.    Amarnath Reddy.S         DB      27-04           Selected  (paid on 26-05)
+43.    Jitesh Kumar             DB      27-04           Rejected  (paid on 26-05)
+44.   Harshavardhan Pawar       DB      28-04           Rejected  (paid on 26-05)
+45.   Vishal Sillu	        DB      28-04           Rejected  (paid on 26-05)
+46.   Anuj Kumar Sharma         DB      28-04           Selected  (paid on 26-05)
+47.   VINAY B S	                DB      28-04           Selected  (paid on 26-05)
+48.   Anil Soni                 DB      29-04           Rejected  (paid on 26-05)
+49.   Subhash Kewat             DB      29-04           Selected  (paid on 26-05)
+50.   Natraj Chigarambatla      DB      29-04           Rejected  (paid on 26-05)
+51.   Shashi Kala               DB      29-04           Rejected  (paid on 26-05)
+52.   Ajit Kumar Singh          DB      29-04           Selected  (paid on 26-05)
+53.   Ashish Shankar Bandi      DB      29-04           Selected  (paid on 26-05)
+54.   Umesh Haral               DB      30-04           Selected   (paid on 26-05)
+55.   Vaishali Narayan Chopade  DB      30-04           Rejected   (paid on 26-05)
+56.   Garima Kushwaha           DB      30-04           Rejected   (paid on 26-05)
+57.   Akilesh Shekar            DB      30-04           Rejected   (paid on 26-05)
+58.   Girish roa                DB      30-04           Rejected   (paid on 26-05)
+59.   Tapajyoti Giri            DB      30-04           Selected   (paid on 26-05)
+60.   Ashish Namdeo             DB      30-04           Selected   (paid on 26-05)
 61.   Dipali Soni               DB      03-05           Rejected
 62.   Sunil Pahurkar            DB      03-05           Rejected
 63.   Nishant Shekhar Vyas      DB      03-05           Selected
