@@ -142,7 +142,7 @@ Prior to DB i completed interview for 23 candidates however i received 12400 ins
 113. Dnyaneshwar Kamthe        DB      25-05           Rejected
 114. Sujeet Kumar              DB      26-05           Selected
 115. Rahulraj Y M.             DB      26-05           Rejected
-
+116. Sachin Suresh             DB      27-05           Rejected
 # Volkswagen
 
 1. Abdul Jabbar          V    14-05           Selected
