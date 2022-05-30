@@ -147,6 +147,8 @@ Paid for 56 people for april month - 2 candidates not paid - ( 1 Krishna Kanhaia
 115. Rahulraj Y M.             DB      26-05           Rejected
 116. Sachin Suresh             DB      27-05           Rejected
 117. Shani Kumar Gupta         DB      27-05           Selected
+118. Kunal                     DB      30-05           Rejected
+120. Rajul Dhanraj Betala     DB      30-05            Rejected
 # Volkswagen
 
 1. Abdul Jabbar          V    14-05           Selected
