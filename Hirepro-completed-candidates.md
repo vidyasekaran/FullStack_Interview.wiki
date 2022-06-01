@@ -120,44 +120,46 @@ Paid for 56 people for april month - 2 candidates not paid - ( 1 Krishna Kanhaia
 88. Diksha Anil Mate	        DB      10-05           Rejected 
 89.  Pravin Bhosale             DB      10-05           Selected 
 90.  Kundan Thakur              DB      10-05           Rejected 
-91. Shravani Kalyankar         DB      10-05           Rejected 
-92. Satish Sanap               DB      11-05           Rejected 
-93. Bhagyashri Suresh Bende    DB      11-05           Rejected 
-94. Kajal Bhaghwan Gaikawad    DB      11-05           Rejected 
-95. Akshay Morkhandikar        DB      12-05           Selected
-96. Abhishek Patil             DB      12-05           Rejected 
-97. Sujit Rajendra Shelar      DB      12-05           Selected
-98. Dhiraj Ramesh Khade        DB      12-05           Selected (coding not done but selecting)
-99. Subham Ray                 DB      12-05           Rejected
-100. Amit Gaikwad              DB      12-05           Selected
-101. Ashutosh Kushwaha         DB      13-05           Selected
-102. Digvijay Pratap Singh     DB      13-05           Rejected
-103. Syed Ghouse Habib         DB      13-05           Selected
-104. Jay Dipak Bhai Raval      DB      23-05           Rejected
-105. Gaurav Upadhyay           DB      23-05           Selected
-106. Abhishek                  DB      23-05           Selected
-107. Priti Chaulkar            DB      23-05           Rejected
-108. Bhupendra Vishwakarma     DB      24-05           Rejected
-109. Nishat Anjum              DB      24-05           Selected
-110. Hunny Sikka               DB      24-05           Selected
-111. Ritesh Kaushik            DB      25-05           Selected
-112. Gaurav Verma              DB      25-05           Rejected
-113. Dnyaneshwar Kamthe        DB      25-05           Rejected
-114. Sujeet Kumar              DB      26-05           Selected
-115. Rahulraj Y M.             DB      26-05           Rejected
-116. Sachin Suresh             DB      27-05           Rejected
-117. Shani Kumar Gupta         DB      27-05           Selected
-118. Kunal                     DB      30-05           Rejected
-120. Rajul Dhanraj Betala     DB      30-05            Rejected
-121. Manjit Sourabh           DB      30-05            Selected
-122. Vijay                    DB      31-05            Rejected
-123. Aman Chaturvedi          DB      31-05            Selected
-124. Veeranjaneyulu G         DB      31-05            Rejected
-125. Manish Kumar             DB      31-05            Selected
-126. Rushikesh Veer           DB      01-06            Rejected
-127. D Nageswara Rao          DB      01-06            Rejected
-128. Kishore Utukuri          DB      01-06            Rejected
-129. Pratik Joshi             DB      01-06            Selected
+91. Shravani Kalyankar          DB      10-05           Rejected 
+92. Satish Sanap                DB      11-05           Rejected 
+93. Bhagyashri Suresh Bende     DB      11-05           Rejected 
+94. Kajal Bhaghwan Gaikawad     DB      11-05           Rejected 
+95. Akshay Morkhandikar         DB      12-05           Selected
+96. Abhishek Patil              DB      12-05           Rejected 
+97. Sujit Rajendra Shelar       DB      12-05           Selected
+98. Dhiraj Ramesh Khade         DB      12-05           Selected (coding not done but selecting)
+99. Subham Ray                  DB      12-05           Rejected
+100. Amit Gaikwad               DB      12-05           Selected
+101. Ashutosh Kushwaha          DB      13-05           Selected
+102. Digvijay Pratap Singh      DB      13-05           Rejected
+103. Syed Ghouse Habib          DB      13-05           Selected
+104. Jay Dipak Bhai Raval       DB      23-05           Rejected
+105. Gaurav Upadhyay            DB      23-05           Selected
+106. Abhishek                   DB      23-05           Selected
+107. Priti Chaulkar             DB      23-05           Rejected
+108. Bhupendra Vishwakarma      DB      24-05           Rejected
+109. Nishat Anjum               DB      24-05           Selected
+110. Hunny Sikka                DB      24-05           Selected
+111. Ritesh Kaushik             DB      25-05           Selected
+112. Gaurav Verma               DB      25-05           Rejected
+113. Dnyaneshwar Kamthe         DB      25-05           Rejected
+114. Sujeet Kumar               DB      26-05           Selected
+115. Rahulraj Y M.              DB      26-05           Rejected
+116. Sachin Suresh              DB      27-05           Rejected
+117. Shani Kumar Gupta          DB      27-05           Selected
+118. Kunal                      DB      30-05           Rejected
+120. Rajul Dhanraj Betala       DB      30-05            Rejected
+121. Manjit Sourabh             DB      30-05            Selected
+122. Vijay                      DB      31-05            Rejected
+123. Aman Chaturvedi            DB      31-05            Selected
+124. Veeranjaneyulu G           DB      31-05            Rejected
+125. Manish Kumar               DB      31-05            Selected
+126. Rushikesh Veer             DB      01-06            Rejected
+127. D Nageswara Rao            DB      01-06            Rejected
+128. Kishore Utukuri            DB      01-06            Rejected
+129. Pratik Joshi               DB      01-06            Selected
+130. Medam Rajesh               DB      01-06            Rejected
+
 # Volkswagen
 
 1. Abdul Jabbar          V    14-05           Selected
