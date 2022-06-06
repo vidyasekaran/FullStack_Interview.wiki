@@ -167,7 +167,7 @@ Paid for 56 people for april month - 2 candidates not paid - ( 1 Krishna Kanhaia
 136. Ashokkumarl                DB      03-06            Selected
 137. Preeti Rani                DB      03-06            Rejected
 138. Sagar Rothe                DB      06-06            Selected
-
+139. Dipali Soni                DB      06-06            Selected
 # Volkswagen
 
 1. Abdul Jabbar          V    14-05           Selected
