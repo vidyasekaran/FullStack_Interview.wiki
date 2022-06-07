@@ -170,11 +170,12 @@ Paid for 56 people for april month - 2 candidates not paid - ( 1 Krishna Kanhaia
 139. Dipali Soni                DB      06-06            Selected
 140. Agnihotri                  DB      06-06            Rejected
 141. Avishek Mazumder           DB      06-06            Selected
-142.  Uttam Kumar               DB      07-06            Rejected 
+142. Uttam Kumar               DB      07-06            Rejected 
 143. Ashish Ganesh Awarkar      DB      07-06            Selected
 144. Premchand Umathe           DB      07-06            Selected
 145. Namrata Gherde             DB      07-06            Selected
-146. Pratik Balkrishna Kadam. 
+146. Pratik Balkrishna Kadam    DB      07-06            Selected
+
 
 # Volkswagen
 
