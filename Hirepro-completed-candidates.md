@@ -174,6 +174,7 @@ Paid for 56 people for april month - 2 candidates not paid - ( 1 Krishna Kanhaia
 143. Ashish Ganesh Awarkar      DB      07-06            Selected
 144. Premchand Umathe           DB      07-06            Selected
 145. Namrata Gherde             DB      07-06            Selected
+146. Pratik Balkrishna Kadam. 
 
 # Volkswagen
 
