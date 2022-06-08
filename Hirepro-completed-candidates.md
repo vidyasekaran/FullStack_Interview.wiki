@@ -178,6 +178,7 @@ Paid for 56 people for april month - 2 candidates not paid - ( 1 Krishna Kanhaia
 147.  Vijendra Klepalli         DB      08-06            Rejected 
 148. Md Asif Muztaba            DB      08-06            Selected
 149. Missmonikag Dhanorkar      DB      08-06            Rejected 
+150. Saptarshi Pramanick        DB      08-06            Selected
 # Volkswagen
 
 1. Abdul Jabbar          V    14-05           Selected
