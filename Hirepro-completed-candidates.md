@@ -175,7 +175,7 @@ Paid for 56 people for april month - 2 candidates not paid - ( 1 Krishna Kanhaia
 144. Premchand Umathe           DB      07-06            Selected
 145. Namrata Gherde             DB      07-06            Selected
 146. Pratik Balkrishna Kadam    DB      07-06            Selected
-
+147.  Vijendra Klepalli         DB      08-06            Rejected 
 
 # Volkswagen
 
