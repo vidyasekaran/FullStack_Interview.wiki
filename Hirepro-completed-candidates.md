@@ -183,6 +183,7 @@ Paid for 56 people for april month - 2 candidates not paid - ( 1 Krishna Kanhaia
 152.  Arvind Kumar Rai          DB      09-06            Selected
 153. Barada Mishra              DB      10-06            Rejected 
 154. Nagaraju                   DB      10-06            Rejected 
+155. Usharani J                 DB      10-06            Selected
 
 # Volkswagen
 
