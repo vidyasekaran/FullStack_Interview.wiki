@@ -186,6 +186,7 @@ Paid for 56 people for april month - 2 candidates not paid - ( 1 Krishna Kanhaia
 155. Usharani J                 DB      10-06            Selected
 156. Kvskaushik                 DB      10-06            Selected
 157. Akarsh Gupta               DB      13-06            Selected
+158. Rishabh Khare              DB      13-06            Selected
 
 # Volkswagen
 
