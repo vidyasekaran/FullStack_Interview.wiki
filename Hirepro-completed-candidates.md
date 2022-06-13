@@ -154,6 +154,9 @@ Paid for 56 people for april month - 2 candidates not paid - ( 1 Krishna Kanhaia
 123. Aman Chaturvedi            DB      31-05            Selected
 124. Veeranjaneyulu G           DB      31-05            Rejected
 125. Manish Kumar               DB      31-05            Selected
+
+--------------------   125  - 60 = 65  ---------------------------
+
 126. Rushikesh Veer             DB      01-06            Rejected
 127. D Nageswara Rao            DB      01-06            Rejected
 128. Kishore Utukuri            DB      01-06            Rejected
@@ -189,6 +192,9 @@ Paid for 56 people for april month - 2 candidates not paid - ( 1 Krishna Kanhaia
 158. Rishabh Khare              DB      13-06            Selected
 159. Ramkrishnaramkrishna       DB      13-06            Rejected 
      Yadavyadav
+
+--------------------   159  - 126 = 33  ---------------------------
+
 # Volkswagen
 
 1. Abdul Jabbar          V    14-05           Selected
