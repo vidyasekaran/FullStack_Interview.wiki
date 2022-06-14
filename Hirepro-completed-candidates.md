@@ -196,6 +196,7 @@ Paid for 56 people for april month - 2 candidates not paid - ( 1 Krishna Kanhaia
 161. Sai Sruthi Yellanki        DB      14-06            Selected
 162. Nikhil Yedke               DB      14-06            Selected
 163. Mani Shankar Awasthi       DB      14-06            Selected
+164. Mohammed Akramulla         DB      14-06            Rejected
 
 --------------------   159  - 126 = 33  ---------------------------
 
