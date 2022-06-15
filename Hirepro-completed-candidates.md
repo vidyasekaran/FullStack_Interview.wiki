@@ -201,7 +201,8 @@ Paid for 56 people for april month - 2 candidates not paid - ( 1 Krishna Kanhaia
 166. Chandan Kumar              DB      15-06            Selected
 167. Rishi Raj                  DB      15-06            Rejected
 168. Monika Singh               DB      15-06            Rejected
---------------------   159  - 126 = 33  ---------------------------
+
+--------------------   168  - 126 = 42  ---------------------------
 
 # Volkswagen
 
