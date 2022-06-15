@@ -20,11 +20,14 @@
 19	Alugubeli Shobharani	22RD FEBRUARY	yes	
 20	HARI SELVARAJ Immediate Joinee	22RD FEBRUARY	yes	
 21	Mayur Patil	21st FEBRUARY	yes	
-22	Ramaraju V	01-Mar	yes	
-23	Satyam Vijayvargiya	02-Mar	yes	
-24	Ginjupalli Rao	28-Feb	Yes	
-25	Bhavya Manasa .	28-Feb	Yes	
-26	Sparklin Mohanta	28-Feb		cancelled
+22	Ginjupalli Rao	28-Feb	Yes	
+23	Bhavya Manasa .	28-Feb	Yes
+24	Ramaraju V	01-Mar	yes	
+25	Sparklin Mohanta	28-Feb		cancelled
+
+----------------Feb ---25 -------
+
+26	Satyam Vijayvargiya	02-Mar	yes	
 27	Siddhartha BHATTACHARJEE	02-Mar-22	Yes	
 28	Pramit Sharma	02-Mar-22	Yes	
 29	Vasumathi Sakthivel	02-Mar-22	Yes	
@@ -72,6 +75,9 @@
 71.     Nupur Priya     30-03-2022      yes
 72.     G Sai Karthik   30-03-2022      yes
 73.     Shivam Bharti   31-03-2022      yes
+
+------------March - -  47 -------------------
+
 74.   Pawan kumar Rajak 02-04-2022      yes
 75. Jaymala Kasle       02-04-2022      yes
 76. Induri Sankaraiah   04-04-2022      yes
@@ -91,9 +97,14 @@
 90.  Naveen K           19-04-2022      yes
 91. Himani Kumari       20-04-2022      yes
 92. harish sigh         25-04-2022      yes
+
+--------------------April ---- 18 ------------
+
 93. Mounika Darapu      17-05-2022      yes  (after long gap)
 94. Manoj Kumar         18-05-2022      yes
 95. ASHISH GARG         19-05-2022      yes 
 96. RAMYA MALARVANNAN   20-05-2022      yes
 97. Khushbu Kumari      20-05-2022      yes
 98. Bhimeswara Rao      21-05-2022      yes
+
+--------------- May  - 6-------------------------
