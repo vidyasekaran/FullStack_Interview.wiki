@@ -198,7 +198,7 @@ Paid for 56 people for april month - 2 candidates not paid - ( 1 Krishna Kanhaia
 163. Mani Shankar Awasthi       DB      14-06            Selected
 164. Mohammed Akramulla         DB      14-06            Rejected
 165. Garvit Sharma              DB      14-06            Rejected
-
+166. Chandan Kumar              DB      15-06            Selected
 --------------------   159  - 126 = 33  ---------------------------
 
 # Volkswagen
