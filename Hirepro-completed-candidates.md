@@ -205,7 +205,9 @@ Paid for 56 people for april month - 2 candidates not paid - ( 1 Krishna Kanhaia
 170. Mohammad Aqib              DB      16-06            Rejected
 171. Gaurav Sahu                DB      16-06            Selected
 172. Uha                        DB      16-06            Selected
---------------------   168  - 126 = 42  ---------------------------
+173. Mangesh Patil              DB      16-06            Rejected
+
+--------------------   173  - 126 = 47  ---------------------------
 
 # Volkswagen
 
