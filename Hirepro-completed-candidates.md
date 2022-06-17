@@ -211,7 +211,7 @@ Paid for 56 people for april month - 2 candidates not paid - ( 1 Krishna Kanhaia
 176. Abhishek Rajashekar        DB      17-06            Rejected
 177. Pranit Tanaji Pawar        DB      17-06            Selected
 178. Vikaskumar                 DB      17-06            Selected
-
+179. Manishjoshi                DB      17-06            Rejected
 --------------------   175  - 126 = 49  ---------------------------
 
 # Volkswagen
