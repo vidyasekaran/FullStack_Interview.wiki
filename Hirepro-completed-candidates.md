@@ -208,6 +208,8 @@ Paid for 56 people for april month - 2 candidates not paid - ( 1 Krishna Kanhaia
 173. Mangesh Patil              DB      16-06            Rejected
 174. Emamul Hussain             DB      16-06            Rejected
 175. Aman Jain                  DB      16-06            Rejected
+176. Abhishek Rajashekar        DB      17-06            Selected
+
 --------------------   175  - 126 = 49  ---------------------------
 
 # Volkswagen
