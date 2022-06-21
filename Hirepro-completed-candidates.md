@@ -219,7 +219,8 @@ Paid for 56 people for april month - 2 candidates not paid - ( 1 Krishna Kanhaia
 184. Sk Aaftab Alam Quaderi     DB      21-06            Selected
 185. Vaishali R                 DB      21-06            Selected
 186. Pritesh Chaudhari          DB      21-06            Selected
---------------------   175  - 126 = 49  ---------------------------
+
+--------------------   186  - 126 = 60  ---------------------------
 
 # Volkswagen
 
