@@ -215,6 +215,8 @@ Paid for 56 people for april month - 2 candidates not paid - ( 1 Krishna Kanhaia
 180. Rajan Palanisamy           DB      20-06            Rejected
 181. Parimal Kashyap.           DB      20-06            Selected
 182. P Srinivas Rao             DB      20-06            Rejected 
+183. Saurabh Singh              DB      21-06            Rejected
+
 --------------------   175  - 126 = 49  ---------------------------
 
 # Volkswagen
