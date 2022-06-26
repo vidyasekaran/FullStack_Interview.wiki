@@ -230,3 +230,9 @@ Paid for 56 people for april month - 2 candidates not paid - ( 1 Krishna Kanhaia
 4. SUBHAKANKHI           V    14-05           REJECTED
 5. Ketan Vaidya.         V    14-05           Selected
 6. Thomas Medhi          V    14-05           Selected
+
+Pending Payment till may (including volkswagen) (69 * 720 = 49680 - 35120 (paid)  = 14560)
+
+1. Voucher to provided for 35120 
+2. Pending payment for DB June - 43200
+3. Total Outstanding - 43200 + 14560 = 57760 and Voucher to be paid for may and june payments pending for DB and Volkswagen
