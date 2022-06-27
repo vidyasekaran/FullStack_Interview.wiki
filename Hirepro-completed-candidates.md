@@ -239,8 +239,14 @@ for Volkswagen.
 3. Akshay Aryan          27-06    Completed
 4. Siva                  27-06    Completed
 
-----
+--------
 
+Hi Ravi,
+As discussed today. Please could you schedule a call at 6 pm on Wednesday (29/06) to discuss the gap in payment for May 2022.
+Actually i had completed the interviews for 63 + 6  = 69 candidates and expected  720 * 69 = rs 49680 but received rs 35,120 gap = 14560
+Candidates list for May is shared below.
+
+--------
 
 Pending Payment till may (including volkswagen) (69 * 720 = 49680 - 35120 (paid)  = 14560) 
 
