@@ -155,7 +155,8 @@ Paid for 56 people for april month - 2 candidates not paid - ( 1 Krishna Kanhaia
 124. Veeranjaneyulu G           DB      31-05            Rejected
 125. Manish Kumar               DB      31-05            Selected
 
---------------------   total - 63  ---------------------------
+--------------------   total -  125 - 62 = 63  --------------------------- for 63 --> 45360 to be paid but only 35120 paid also 6 candidates pending
+for Volkswagen.
 
 126. Rushikesh Veer             DB      01-06            Rejected
 127. D Nageswara Rao            DB      01-06            Rejected
@@ -231,8 +232,10 @@ Paid for 56 people for april month - 2 candidates not paid - ( 1 Krishna Kanhaia
 5. Ketan Vaidya.         V    14-05           Selected
 6. Thomas Medhi          V    14-05           Selected
 
-Pending Payment till may (including volkswagen) (69 * 720 = 49680 - 35120 (paid)  = 14560)
+Pending Payment till may (including volkswagen) (69 * 720 = 49680 - 35120 (paid)  = 14560) 
+
+For 69 interviews only rs 35120 is only paid pending amount is 14560. 
 
 1. Voucher to provided for 35120 
 2. Pending payment for DB June - 43200
-3. Total Outstanding - 43200 + 14560 = 57760 and Voucher to be paid for may and june payments pending for DB and Volkswagen
+3. Total Outstanding - 43200 + 14560 = 57760 and Voucher to be paid for may and june payments pending for DB and Volkswagen.
