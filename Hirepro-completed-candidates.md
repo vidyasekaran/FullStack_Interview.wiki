@@ -232,6 +232,16 @@ for Volkswagen.
 5. Ketan Vaidya.         V    14-05           Selected
 6. Thomas Medhi          V    14-05           Selected
 
+# TCS
+
+1. Salony Gupta          27-06    Completed
+2. Sharmila   Varanasi   27-06    Completed
+3. Akshay Aryan          27-06    Completed
+4. Siva                  27-06    Completed
+
+----
+
+
 Pending Payment till may (including volkswagen) (69 * 720 = 49680 - 35120 (paid)  = 14560) 
 
 For 69 interviews only rs 35120 is only paid pending amount is 14560. 
