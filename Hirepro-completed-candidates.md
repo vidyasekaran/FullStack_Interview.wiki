@@ -247,6 +247,7 @@ for Volkswagen.
 11. Nisha Makwana        30-06    completed
 12. Gujjula Sai Ramya.   30-06    completed
 13. Pinjari Naushad Chandpasha  30-06  completed
+14. Priyanka Roy         30-06    completed
 
 --------
 
