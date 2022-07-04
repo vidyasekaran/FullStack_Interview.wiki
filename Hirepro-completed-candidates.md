@@ -221,7 +221,11 @@ for Volkswagen.
 185. Vaishali R                 DB      21-06            Selected
 186. Pritesh Chaudhari          DB      21-06            Selected
 
---------------------   186  - 126 = 60  ---------------------------
+--------------------   186  - 126 = 60  -------------------------
+
+FYI:- DB total interviews made 123 = 88560  but paid 77600 ( 15 jun 35120, 28 jun 11520, 4 jul 30960)
+Pending 10960 which is 15 candidates pending.
+
 
 # Volkswagen
 
