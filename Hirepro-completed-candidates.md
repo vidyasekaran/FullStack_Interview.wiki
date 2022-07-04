@@ -252,6 +252,7 @@ Pending 10960 which is 15 candidates pending.
 12. Gujjula Sai Ramya.   30-06    completed
 13. Pinjari Naushad Chandpasha  30-06  completed
 14. Priyanka Roy         30-06    completed
+15. Kush Sharma          04-07    completed
 
 --------
 
