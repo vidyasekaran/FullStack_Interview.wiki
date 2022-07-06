@@ -254,6 +254,7 @@ Pending 10960 which is 15 candidates pending.
 14. Priyanka Roy         30-06    completed
 15. Kush Sharma          04-07    completed
 16. Mayur Kumar Aggarwal 06-07    completed
+17. Aniruddha Mahato     06-07    completed
 
 --------
 
