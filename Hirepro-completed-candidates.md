@@ -256,6 +256,7 @@ Pending 10960 which is 15 candidates pending.
 16. Mayur Kumar Aggarwal 06-07    completed
 17. Aniruddha Mahato     06-07    completed
 18. Ashish Kaushik       07-07    completed
+19. Jothikumar V         07-07    completed
 
 --------
 
