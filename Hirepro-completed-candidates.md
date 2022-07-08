@@ -257,7 +257,7 @@ Pending 10960 which is 15 candidates pending.
 17. Aniruddha Mahato     06-07    completed
 18. Ashish Kaushik       07-07    completed
 19. Jothikumar V         07-07    completed
-
+20. Satish Y Turkar      08-07    completed
 --------
 
 Hi Ravi,
