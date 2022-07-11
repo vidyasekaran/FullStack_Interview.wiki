@@ -261,6 +261,7 @@ Pending 10960 which is 15 candidates pending.
 21. Guruswami Mandava    08-07    completed
 22. Hemanth Kumar        11-07    completed 
     Karthikeyan
+23. Manish Kumar         11-07    completed 
 --------
 
 Hi Ravi,
