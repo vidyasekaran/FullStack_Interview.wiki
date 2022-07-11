@@ -259,6 +259,8 @@ Pending 10960 which is 15 candidates pending.
 19. Jothikumar V         07-07    completed
 20. Satish Y Turkar      08-07    completed
 21. Guruswami Mandava    08-07    completed
+22. Hemanth Kumar        11-07    completed 
+    Karthikeyan
 --------
 
 Hi Ravi,
