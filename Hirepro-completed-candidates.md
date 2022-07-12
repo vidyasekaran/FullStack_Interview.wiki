@@ -202,6 +202,8 @@ for Volkswagen.
 166. Chandan Kumar              DB      15-06            Selected
 167. Rishi Raj                  DB      15-06            Rejected
 168. Monika Singh               DB      15-06            Rejected
+------ paid till june 15th --------------------------------------
+
 169.  Ujjwal Rai                DB      16-06            Selected
 170. Mohammad Aqib              DB      16-06            Rejected
 171. Gaurav Sahu                DB      16-06            Selected
@@ -223,7 +225,7 @@ for Volkswagen.
 
 --------------------   186  - 126 = 60  -------------------------
 
-FYI:- DB total interviews made 123 = 88560  but paid 77600 ( 15 jun 35120, 28 jun 11520, 4 jul 30960)
+FYI:- DB total interviews made 123 = 88560  but paid 77600 ( 15 jun 35120, 28 jun 11520, 4 jul 30960, 12 Jul 13680 )
 Pending 10960 which is 15 candidates pending.
 
 
