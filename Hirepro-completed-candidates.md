@@ -269,6 +269,7 @@ Pending 10960 which is 15 candidates pending.
 26. Haribabu Mandalapu    12-07    completed
 27. Saikrishna            12-07    completed
 28. Avinash Kumar         13-07    completed
+29. Praveen Bhandari      13-07    completed
 --------
 
 Hi Ravi,
