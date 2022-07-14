@@ -272,6 +272,8 @@ Pending 10960 which is 15 candidates pending.
 29. Praveen Bhandari      13-07    completed
 30. P Phaneesh            14-07    completed
 31. Deepak Mishra         14-07    completed
+32. Ramya Sree Pydimukkala14-07    completed
+
 --------
 
 Hi Ravi,
