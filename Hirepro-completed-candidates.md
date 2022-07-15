@@ -316,3 +316,38 @@ TCS
 
 13
 
+----
+For DB 8
+ 
+april 4 mising
+
+may - 2 missing
+
+jun - 2 missing
+
+---
+
+
+
+197 - 6 - 13 = 178
+
+april 4 mising
+
+may - 3 missing
+
+jun - 2 missing
+
+GOT SO FAR in bank  - 131600
+
+12 july - 13680
+04 july - 30960
+28 jun -  11520
+15 jun -  35120
+26 may(har) - 40320
+
+----------------------
+131600 only got so far but as per voucher to get 141840
+
+as per voucher 197 but money given for 183 
+only ie 131600 but as per my count - 204
+------------------
