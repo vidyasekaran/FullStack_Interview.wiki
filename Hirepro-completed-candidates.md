@@ -290,3 +290,26 @@ For 69 interviews only rs 35120 is only paid pending amount is 14560.
 1. Voucher to provided for 35120 
 2. Pending payment for DB June - 43200
 3. Total Outstanding - 43200 + 14560 = 57760 and Voucher to be paid for may and june payments pending for DB and Volkswagen.
+
+----------
+
+Voucher calculation
+---------------------
+351  - 296  = 55
+3838 - 3796 = 42
+5318 - 5308 = 10
+6667-6434 = 62
+------------------
+169
+-----------------
+
+volks
+
+3844 - 3839 = 6
+
+------
+
+TCS 
+
+13
+
