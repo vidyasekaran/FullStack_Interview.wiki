@@ -275,6 +275,8 @@ Pending 10960 which is 15 candidates pending.
 32. Ramya Sree Pydimukkala14-07    completed
 33. Umamaheswararao Kandula 15-07  completed
 34. Balachandra K.        15-07    completed
+35. Jlnshree              15-07    completed
+
 --------
 
 Hi Ravi,
