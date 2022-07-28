@@ -284,6 +284,7 @@ Pending 10960 which is 15 candidates pending.
 --------
 as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
 
+as per voucher hirepro paid for 203 for (DB,Volks and TCS 
 08-04-2022 
 20-04-2022
 23-05  - 4 missing
