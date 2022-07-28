@@ -91,7 +91,7 @@ Paid for 56 people for april month - 2 candidates not paid - ( 1 Krishna Kanhaia
 59.   Tapajyoti Giri            DB      30-04           Selected   (paid on 26-05)
 60.   Ashish Namdeo             DB      30-04           Selected   (paid on 26-05)
 61.   Dipali Soni               DB      03-05           Rejected
-62.   Sunil Pahurkar            DB      03-05           Rejected
+62.   Sunil Pahurkar            DB      03-05           Rejected   
 63.   Nishant Shekhar Vyas      DB      03-05           Selected
 64.   Abhiraj Shubash Palav     DB      03-05           Selected
 65.   Nikhil Kuhite             DB      03-05           Selected
@@ -133,10 +133,10 @@ Paid for 56 people for april month - 2 candidates not paid - ( 1 Krishna Kanhaia
 101. Ashutosh Kushwaha          DB      13-05           Selected
 102. Digvijay Pratap Singh      DB      13-05           Rejected
 103. Syed Ghouse Habib          DB      13-05           Selected
-104. Jay Dipak Bhai Raval       DB      23-05           Rejected
-105. Gaurav Upadhyay            DB      23-05           Selected
-106. Abhishek                   DB      23-05           Selected
-107. Priti Chaulkar             DB      23-05           Rejected
+104. Jay Dipak Bhai Raval       DB      23-05           Rejected  - missing in voucher
+105. Gaurav Upadhyay            DB      23-05           Selected  - missing in voucher
+106. Abhishek                   DB      23-05           Selected  - missing in voucher
+107. Priti Chaulkar             DB      23-05           Rejected  - missing in voucher
 108. Bhupendra Vishwakarma      DB      24-05           Rejected
 109. Nishat Anjum               DB      24-05           Selected
 110. Hunny Sikka                DB      24-05           Selected
@@ -146,7 +146,7 @@ Paid for 56 people for april month - 2 candidates not paid - ( 1 Krishna Kanhaia
 114. Sujeet Kumar               DB      26-05           Selected
 115. Rahulraj Y M.              DB      26-05           Rejected
 116. Sachin Suresh              DB      27-05           Rejected
-117. Shani Kumar Gupta          DB      27-05           Selected
+117. Shani Kumar Gupta          DB      27-05           Selected  (missing in voucer)
 118. Kunal                      DB      30-05           Rejected
 120. Rajul Dhanraj Betala       DB      30-05            Rejected
 121. Manjit Sourabh             DB      30-05            Selected
@@ -201,7 +201,7 @@ for Volkswagen.
 165. Garvit Sharma              DB      14-06            Rejected
 166. Chandan Kumar              DB      15-06            Selected
 167. Rishi Raj                  DB      15-06            Rejected
-168. Monika Singh               DB      15-06            Rejected
+168. Monika Singh               DB      15-06            Rejected  voucher missing
 ------ paid till june 15th --------------------------------------
 
 169.  Ujjwal Rai                DB      16-06            Selected
