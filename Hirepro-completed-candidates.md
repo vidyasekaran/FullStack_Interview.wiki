@@ -30,10 +30,10 @@ Prior to DB i completed interview for 23 candidates however i received 12400 ins
 Paid for 56 people for april month - 2 candidates not paid - ( 1 Krishna Kanhaia  & 19  Md Shadab Razi) 
 -----------------------------------------------------------------------------------------------
 
-1       Krishna Kanhaia         DB      08-04-2022      selected   not paid  
+1       Krishna Kanhaia         DB      08-04-2022      selected   **not paid **   
 2       Ashish Gupta	        DB      09-04-2022      rejected    Paid (before 26-05)
 3       Shashi Kala             DB      09-04-2022      rejected  (paid on 26-05)
-4       Vikram M Khaire         DB      09-04-2022      selected    Paid  (before 26-05)
+4       Vikram M Khaire         DB      09-04-2022      selected    Paid  (before 26-05)    
 5.      Sameer Shirish Zunjar   DB      11-04-2022      selected  (paid on 26-05)
 6       Amit Range              DB      11-04-2022      selected  (paid on 26-05)
 7       Kishor Jdhv             DB      11-04-2022      rejected  (paid on 26-05)
@@ -48,7 +48,7 @@ Paid for 56 people for april month - 2 candidates not paid - ( 1 Krishna Kanhaia
 16.     Rahul Nimbalkar         DB      20-04-2022      rejected  (paid on 26-05)
 17.     Vikas D Hogale          DB      20-04-2022      selected  (paid on 26-05)
 18.     Shailesh Shinde         DB      20-04-2022      selected  (paid on 26-05)
-19.     Md Shadab Razi          DB      20-04-2022      rejected - 1 missing
+19.     Md Shadab Razi          DB      20-04-2022      rejected - **not paid ** 
 20.     Rahil Zafar             DB      21-04-2022      rejected  (paid on 26-05)
 21     Ravina Thakre            DB      21-04-2022      selected  (paid on 26-05)
 22.     Ashish Y Waghmare       DB      21-04-2022      selected  (paid on 26-05)
