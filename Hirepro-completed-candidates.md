@@ -260,7 +260,8 @@ Pending 10960 which is 15 candidates pending.
 18. Ashish Kaushik       07-07    completed
 19. Jothikumar V         07-07    completed
 20. Satish Y Turkar      08-07    completed
-21. Guruswami Mandava    08-07    completed
+21. Guruswami Mandava    08-07    completed  -- present in voucher till here..
+
 22. Hemanth Kumar        11-07    completed 
     Karthikeyan
 23. Manish Kumar          11-07    completed 
@@ -281,6 +282,17 @@ Pending 10960 which is 15 candidates pending.
 38. Krishnasanjay Y M     15-07    completed  
 
 --------
+as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
+
+08-04-2022 
+20-04-2022
+23-05  - 4 missing
+27-05
+15-06 
+
+
+
+---
 
 Hi Ravi,
 As discussed today. Please could you schedule a call at 6 pm on Wednesday (29/06) to discuss the gap in payment for May 2022.
