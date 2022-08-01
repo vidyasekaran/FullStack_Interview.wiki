@@ -279,8 +279,9 @@ Pending 10960 which is 15 candidates pending.
 35. Jlnshree              15-07    completed
 36. Nikhil Sarna          15-07    completed
 37. Leeladri Dommalapati  15-07    completed 
-38. Krishnasanjay Y M     15-07    completed  
-
+38. Krishnasanjay Y M     15-07    completed
+  
+39. Shakeeb Ahmad         01-08    completed
 --------
 as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
 
