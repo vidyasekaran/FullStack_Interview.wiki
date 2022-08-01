@@ -282,6 +282,7 @@ Pending 10960 which is 15 candidates pending.
 38. Krishnasanjay Y M     15-07    completed
   
 39. Shakeeb Ahmad         01-08    completed
+40. Mounika Boorugu       01-08    completed
 --------
 as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
 
