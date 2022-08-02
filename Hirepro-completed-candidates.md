@@ -286,6 +286,7 @@ Pending 10960 which is 15 candidates pending.
 41.  Nutalapati Sandeep   01-08    completed
 42. Debashis Ghosh        01-08    completed
 43. Mounika Bandreddi     01-08    completed
+44. Gurudatta Hegde       02-08    completed
 
 --------
 as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
