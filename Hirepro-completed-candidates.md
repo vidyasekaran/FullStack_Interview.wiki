@@ -290,6 +290,7 @@ Pending 10960 which is 15 candidates pending.
 45. Devendra Kushwaha     02-08    completed
 46. Naresh Boodida        02-08    completed
 47. Ramesh Aithagoina     03-08    completed
+48. Shantanu Dwivedi      03-08    completed 
 --------
 as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
 
