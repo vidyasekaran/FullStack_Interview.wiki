@@ -296,6 +296,7 @@ Pending 10960 which is 15 candidates pending.
 51. V Panchajanya         04-08    completed
 52. Pavithra R            04-08    completed
 53. Pavan Kumar Gadi      04-08    completed
+54. Poornima V            04-08    completed
 --------
 as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
 
