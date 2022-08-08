@@ -302,6 +302,7 @@ Pending 10960 which is 15 candidates pending.
 56. Kalpana Pariti        08-08    completed
 57. Ramesh G              08-08    completed
 58. Tamilarasi            08-08    completed
+59. Ajay Sharma           08-08    not started
 --------
 
 as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
