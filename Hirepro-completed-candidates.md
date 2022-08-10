@@ -304,6 +304,8 @@ Pending 10960 which is 15 candidates pending.
 58. Tamilarasi            08-08    completed
 59. Ajay Sharma           08-08    completed
 60. Kalyan Kodapaka       09-08    completed
+61. Ankit Garg            10-08    completed
+
 --------
 
 as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
