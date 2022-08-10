@@ -306,7 +306,7 @@ Pending 10960 which is 15 candidates pending.
 60. Kalyan Kodapaka       09-08    completed
 61. Ankit Garg            10-08    completed
 62. Pawan Gurjar          10-08    completed
-
+63. Kewal Kanojia         10-08    completed
 --------
 
 as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
