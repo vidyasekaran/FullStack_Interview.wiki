@@ -305,6 +305,7 @@ Pending 10960 which is 15 candidates pending.
 59. Ajay Sharma           08-08    completed
 60. Kalyan Kodapaka       09-08    completed
 61. Ankit Garg            10-08    completed
+62. Pawan Gurjar          10-08    completed
 
 --------
 
