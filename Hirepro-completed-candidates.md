@@ -308,7 +308,7 @@ Pending 10960 which is 15 candidates pending.
 62. Pawan Gurjar          10-08    completed
 63. Kewal Kanojia         10-08    completed
 64. Anto Pious            10-08    completed
-65. Sunil Kumar           11-08    completed
+
 
 --------
 
