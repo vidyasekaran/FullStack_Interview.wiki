@@ -309,7 +309,8 @@ Pending 10960 which is 15 candidates pending.
 63. Kewal Kanojia         10-08    completed
 64. Anto Pious            10-08    completed
 65. Saisumanth Pasumarthi 17-08    completed
-
+66. Kamal Kishore         17-08    completed
+ 
 --------
 
 as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
