@@ -313,6 +313,7 @@ Pending 10960 which is 15 candidates pending.
 67. Kapil Kamale          17-08    completed
 68. Somaiah K             18-08    completed
 69. Neeraj Kumar Pandey   19-08    completed
+70. Inakashnakka          19-08    completed
 --------
 
 as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
