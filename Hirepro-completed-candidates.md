@@ -315,7 +315,7 @@ Pending 10960 which is 15 candidates pending.
 69. Neeraj Kumar Pandey   19-08    completed
 70. Inakashnakka          19-08    completed
 71. Tamilselvan           22-08    completed 
-72. 
+72. Pramod Sharma         22-08    completed 
 --------
 
 as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
