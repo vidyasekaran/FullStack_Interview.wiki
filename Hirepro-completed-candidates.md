@@ -317,6 +317,7 @@ Pending 10960 which is 15 candidates pending.
 71. Tamilselvan           22-08    completed 
 72. Pramod Sharma         22-08    completed 
 73. Manoranjan Kumar      22-08    completed 
+74. Kesava                23-08    completed 
 --------
 
 as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
