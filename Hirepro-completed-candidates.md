@@ -324,6 +324,7 @@ Pending 10960 which is 15 candidates pending.
 78. Anusha Yellisetti.    24-08    completed
 79. Jayapriya R           24-08    completed
 80. Rakesh R Pai          24-08    completed
+81. Hifzurrahaman         25-08 
 --------
 
 as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
