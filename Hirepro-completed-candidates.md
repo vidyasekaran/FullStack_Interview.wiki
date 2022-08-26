@@ -329,6 +329,7 @@ Pending 10960 which is 15 candidates pending.
 83. Shalu Gupta           25-08    completed
 84. Shwetha Hm            26-08    completed 
 85. Priya Kumari.         26-08    completed 
+86. Summy Saurav          26-08    completed 
 --------
 
 as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
