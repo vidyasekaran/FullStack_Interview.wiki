@@ -299,6 +299,8 @@ Pending 10960 which is 15 candidates pending.
 54. Poornima V            04-08    completed
 55. Puneet Dhammi         04-08    completed
 
+—paid 12240 from aug 1st to 4 th 17 candi
+
 56. Kalpana Pariti        08-08    completed
 57. Ramesh G              08-08    completed
 58. Tamilarasi            08-08    completed
@@ -308,6 +310,11 @@ Pending 10960 which is 15 candidates pending.
 62. Pawan Gurjar          10-08    completed
 63. Kewal Kanojia         10-08    completed
 64. Anto Pious            10-08    completed
+
+ —- paid 6480 for 9 candi
+
+
+
 65. Saisumanth Pasumarthi 17-08    completed
 66. Kamal Kishore         17-08    completed
 67. Kapil Kamale          17-08    completed
