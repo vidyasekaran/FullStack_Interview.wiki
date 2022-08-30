@@ -339,6 +339,7 @@ Pending 10960 which is 15 candidates pending.
 86. Summy Saurav          26-08    completed 
 87. Nikhil Indurkar       26-08    completed
 88. Paresh Kalsariya      30-08    completed 
+89. Vikas Chauhan         30-08    completed 
 --------
 
 as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
