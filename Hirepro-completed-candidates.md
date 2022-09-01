@@ -346,6 +346,7 @@ Pending 10960 which is 15 candidates pending.
 92. Vishnu Kanchanam      01-09    completed
 93. Vijay Kumar  01-09    completed
 94. Subhash Nayak  01-09    completed
+95. Nitesh Dutt    01-09    completed
 --------
 
 as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
