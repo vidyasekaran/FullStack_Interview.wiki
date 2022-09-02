@@ -349,6 +349,7 @@ Pending 10960 which is 15 candidates pending.
 95. Nitesh Dutt    01-09    completed
 96. Kommirivenkatesu Y M. 02-09  completed
 97. Apeksha Saxena  02-09  completed
+98. Amit Verma    02-09  completed
 --------
 
 as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
