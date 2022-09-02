@@ -351,7 +351,15 @@ Pending 10960 which is 15 candidates pending.
 97. Apeksha Saxena  02-09  completed
 98. Amit Verma    02-09  completed
 99. Rajesh Kumar Yadav  02-09  completed
+
 --------
+
+OPTUM 
+-----
+
+1. Sarim Hussain  03-09  completed
+2. Abdul Samad    03-09  completed
+
 
 as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
 
