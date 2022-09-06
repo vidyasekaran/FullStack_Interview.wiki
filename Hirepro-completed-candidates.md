@@ -359,12 +359,13 @@ Pending 10960 which is 15 candidates pending.
 OPTUM 
 -----
 
-1. Sarim Hussain  03-09  completed
-2. Abdul Samad    03-09  completed
-3. Sanad Jhariya  05-09  completed
-4. Bobby Mathur   05-09  completed
-5. Dhruv Prajapati 05-09  completed
-6. Abhay Sain     05-09  completed
+1. Sarim Hussain    03-09  fse
+2. Abdul Samad      03-09  fse
+3. Sanad Jhariya    05-09  fse
+4. Bobby Mathur     05-09  fse
+5. Dhruv Prajapati  05-09  fse 
+6. Abhay Sain       05-09  fse
+7. Rahul Kumar      06-09  devops
 
 as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
 
