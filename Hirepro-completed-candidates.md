@@ -280,7 +280,9 @@ Pending 10960 which is 15 candidates pending.
 36. Nikhil Sarna          15-07    completed
 37. Leeladri Dommalapati  15-07    completed 
 38. Krishnasanjay Y M     15-07    completed
-  
+
+---- Aug count ------
+
 39. Shakeeb Ahmad         01-08    completed
 40. Mounika Boorugu       01-08    completed
 41.  Nutalapati Sandeep   01-08    completed
@@ -338,6 +340,9 @@ Pending 10960 which is 15 candidates pending.
 85. Priya Kumari.         26-08    completed 
 86. Summy Saurav          26-08    completed 
 87. Nikhil Indurkar       26-08    completed
+
+----- got voucher till here and voucher count - 49 ---
+
 88. Paresh Kalsariya      30-08    completed 
 89. Vikas Chauhan         30-08    completed 
 90. Sushma Veldanda       30-08    completed 
