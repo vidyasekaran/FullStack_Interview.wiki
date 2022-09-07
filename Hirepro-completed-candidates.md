@@ -254,6 +254,8 @@ Pending 10960 which is 15 candidates pending.
 12. Gujjula Sai Ramya.   30-06    completed
 13. Pinjari Naushad Chandpasha  30-06  completed
 14. Priyanka Roy         30-06    completed
+-- july count ---
+
 15. Kush Sharma          04-07    completed
 16. Mayur Kumar Aggarwal 06-07    completed
 17. Aniruddha Mahato     06-07    completed
@@ -280,6 +282,7 @@ Pending 10960 which is 15 candidates pending.
 36. Nikhil Sarna          15-07    completed
 37. Leeladri Dommalapati  15-07    completed 
 38. Krishnasanjay Y M     15-07    completed
+---- july count 23 -----
 
 ---- Aug count ------
 
