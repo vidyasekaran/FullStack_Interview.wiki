@@ -366,6 +366,10 @@ OPTUM
 5. Dhruv Prajapati  05-09  fse 
 6. Abhay Sain       05-09  fse
 7. Rahul Kumar      06-09  devops
+8. Harshini Bhupathi 07-09 devops
+9. Shamitha Miriyala 07-09 devops
+10. Gayatri Mora     07-09 devops
+11. Antharapu Jyoshna 07-09 devops  
 
 as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
 
