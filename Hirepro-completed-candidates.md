@@ -379,6 +379,10 @@ OPTUM
 9. Shamitha Miriyala 07-09 devops
 10. Gayatri Mora     07-09 devops
 11. Antharapu Jyoshna 07-09 devops  
+12. Suriya Prasad  08-09 fse
+13. Mahesh Krishnan Y 08-09 fse
+14. Sarathikannan K   08-09 fse
+15. Yazhini Kannan    08-09 fse
 
 as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
 
