@@ -364,6 +364,7 @@ Pending 10960 which is 15 candidates pending.
 102.  Navneet Sharma  05-09 completed
 103. Sumit Debnath    07-09 completed
 104. Vandhana  08-09 completed
+105. Ashish Kumar 08-09 completed
 --------
 
 OPTUM 
