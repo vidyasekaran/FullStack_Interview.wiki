@@ -385,6 +385,10 @@ OPTUM
 13. Mahesh Krishnan Y 08-09 fse
 14. Sarathikannan K   08-09 fse
 15. Yazhini Kannan    08-09 fse
+16. nisha choudhary   09-09 fse
+17. Shruti S  09-09 fse
+18. vasanth D  09-09 fse
+19. Lalitha kumar 09-09 fse
 
 as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
 
