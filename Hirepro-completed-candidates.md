@@ -392,11 +392,11 @@ OPTUM
 18. vasanth D  09-09 fse
 19. Lalitha kumar 09-09 fse
 20. Adarsh Jayan  12-09
-21.  Lavanya A    
-22. Satwik Sripathi
-23. Sakthi Shravan S
-24. Mukeshvar A
-25. Kavya Gurram 
+21.  Lavanya A    12-09
+22. Satwik Sripathi 12-09
+23. Sakthi Shravan S 12-09
+24. Mukeshvar A  12-09
+25. Kavya Gurram 12-09
 
 as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
 
