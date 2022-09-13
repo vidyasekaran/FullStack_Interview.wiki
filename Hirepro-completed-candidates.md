@@ -398,6 +398,14 @@ OPTUM
 23. Sakthi Shravan S 12-09
 24. Mukeshvar A  12-09
 25. Kavya Gurram 12-09
+26. Aman Raj     13-09
+27. Rahul Kumar. 13-09
+28. Fathima Shaik 13-09
+29. Rishita Singh 13-09
+30. Husna Naairah 13-09
+31. Rishita Singh 13-09
+32. Suman Kumari. 13-09
+
 
 as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
 
