@@ -369,6 +369,7 @@ Pending 10960 which is 15 candidates pending.
 107. Sirisha P  12-09 completed
 108. S Shailendra 12-09 completed
 109. Cell 13-09 completed
+110. Yogesh Kadam 15-09 completed
 --------
 
 OPTUM 
