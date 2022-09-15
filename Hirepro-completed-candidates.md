@@ -411,6 +411,13 @@ OPTUM
 35. Sahithi Rao 14-09
 36. Hrushitha Chavan  14-09
 37. Urja Jain   14-09
+38. Upendra Singh Chauhan 15-09
+39. Sumit Singh  15-09
+40. Ayush Baghel  15-09
+41. Jayesh Rawat  15-09
+42. Govind Vishwakarma 15-09
+43. Nishant Kumar  15-09
+44. Manoj Kumar Singh 15-09
 
 
 as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
