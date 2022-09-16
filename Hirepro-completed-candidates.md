@@ -418,6 +418,13 @@ OPTUM
 41. Govind Vishwakarma 15-09
 42. Nishant Kumar  15-09
 43. Manoj Kumar Singh 15-09
+44. Rashi Jain      16-09
+45. Muskan Verma    16-09 
+46. Riya Pandey     16-09
+47. Harshita Bajpai 16-09
+48. Shikha Rai      16-09
+49. Shreya Gupta    16-09
+50. ADYA JHA        16-09
 
 
 as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
