@@ -303,9 +303,6 @@ Pending 10960 which is 15 candidates pending.
 53. Pavan Kumar Gadi      04-08    completed
 54. Poornima V            04-08    completed
 55. Puneet Dhammi         04-08    completed
-
-—paid 12240 from aug 1st to 4 th 17 candi
-
 56. Kalpana Pariti        08-08    completed
 57. Ramesh G              08-08    completed
 58. Tamilarasi            08-08    completed
@@ -315,11 +312,6 @@ Pending 10960 which is 15 candidates pending.
 62. Pawan Gurjar          10-08    completed
 63. Kewal Kanojia         10-08    completed
 64. Anto Pious            10-08    completed
-
- —- paid 6480 for 9 candi
-
-
-
 65. Saisumanth Pasumarthi 17-08    completed
 66. Kamal Kishore         17-08    completed
 67. Kapil Kamale          17-08    completed
@@ -343,13 +335,12 @@ Pending 10960 which is 15 candidates pending.
 85. Priya Kumari.         26-08    completed 
 86. Summy Saurav          26-08    completed 
 87. Nikhil Indurkar       26-08    completed
-
------ got voucher till here and voucher count - 49 ---
-
 88. Paresh Kalsariya      30-08    completed 
 89. Vikas Chauhan         30-08    completed 
 90. Sushma Veldanda       30-08    completed 
 91. Alok Kumar Tiwari     30-08    completed
+
+-- Voucher Verfied ---
 
 92. Vishnu Kanchanam      01-09    completed
 93. Vijay Kumar  01-09    completed
