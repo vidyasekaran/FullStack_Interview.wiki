@@ -284,7 +284,7 @@ Pending 10960 which is 15 candidates pending.
 38. Krishnasanjay Y M     15-07    completed
 ---- july count 23 -----
 
----- Aug count ------
+---- Aug count 53------
 
 39. Shakeeb Ahmad         01-08    completed
 40. Mounika Boorugu       01-08    completed
