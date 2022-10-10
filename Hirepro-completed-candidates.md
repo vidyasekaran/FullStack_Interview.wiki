@@ -380,13 +380,13 @@ OPTUM
 12. Suriya Prasad  08-09 fse
 13. Mahesh Krishnan Y 08-09 fse
 14. Sarathikannan K   08-09 fse
+
+----pAID TILL HERE -- paid till here with payment of 26640 rs for 37 candi --
+
 15. Yazhini Kannan    08-09 fse
 16. nisha choudhary   09-09 fse
 17. Shruti S  09-09 fse
 18. vasanth D  09-09 fse
-
---- paid till here with payment of 26640 rs for 37 candi --
-
 19. Lalitha kumar 09-09 fse
 20. Adarsh Jayan  12-09
 21.  Lavanya A    12-09
@@ -418,6 +418,9 @@ OPTUM
 47. Shikha Rai      16-09
 48. Shreya Gupta    16-09
 49. ADYA JHA        16-09
+
+-- for 34 candidates to be paid ---
+
 
 
 as per recent voucher received below are missing candidates - below 8 candidates are missing - need to check bank credit for cross verfication.
