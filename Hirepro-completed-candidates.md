@@ -384,6 +384,9 @@ OPTUM
 16. nisha choudhary   09-09 fse
 17. Shruti S  09-09 fse
 18. vasanth D  09-09 fse
+
+--- paid till here with payment of 26640 rs for 37 candi --
+
 19. Lalitha kumar 09-09 fse
 20. Adarsh Jayan  12-09
 21.  Lavanya A    12-09
