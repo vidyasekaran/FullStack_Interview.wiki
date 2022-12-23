@@ -36,3 +36,4 @@ S.no	Name
 **23-12**
 
 16. Harsh Raj Singh
+17. Aniruddha S. Karuley
