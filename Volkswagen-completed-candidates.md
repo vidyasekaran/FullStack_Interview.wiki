@@ -52,3 +52,8 @@ S.no	Name
 21. Sudhanshu Shukla
 22. Achyutananda
 23. SNEHANKUR CHAKRABORTY
+
+**30-12**
+
+24. Denny James
+
