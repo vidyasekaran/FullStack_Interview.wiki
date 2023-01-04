@@ -76,3 +76,4 @@ S.no	Name
 
 34. SATHINIVASAN S
 35. Vimal Dudakiya
+36. Rishiraj Sharma
