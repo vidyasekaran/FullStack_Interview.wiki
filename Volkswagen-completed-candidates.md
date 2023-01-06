@@ -83,3 +83,7 @@ S.no	Name
 37. Sachin N
 38. Swetha S
 39. Soumya Gumaste
+
+**06-01**
+
+40. Vivek Pandey
