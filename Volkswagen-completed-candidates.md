@@ -55,7 +55,7 @@ S.no	Name
 
 **30-12**
 
-24. Denny James
+24. Denny James  -- **paid till here**
 
 **02-01**
 
