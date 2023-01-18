@@ -128,4 +128,6 @@ S.no	Name
 
 **18-01**
 
-57. Abhilasha Arya
+57. Abhilasha Arya (interview not completed)
+
+58. Ankit Singh Thakur
