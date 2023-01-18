@@ -131,3 +131,5 @@ S.no	Name
 57. Abhilasha Arya (interview not completed)
 
 58. Ankit Singh Thakur
+
+59. Siddharth Soni
